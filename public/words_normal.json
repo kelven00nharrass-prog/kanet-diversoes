@@ -22,17 +22,17 @@
   {
     "id": 3,
     "words": [
-      "Barco turquesa",
+      "Xigubo",
       "Damasco",
       "Espumadeira",
       "Acordar",
-      "Térmita"
+      "Makwayela"
     ]
   },
   {
     "id": 4,
     "words": [
-      "Carne de porco",
+      "Ngalanga",
       "Selva",
       "Calcanhar",
       "Fígado",
@@ -42,10 +42,10 @@
   {
     "id": 5,
     "words": [
-      "Bandeja de tinta",
-      "Naja",
+      "Semba",
+      "Kizomba",
       "Mirtilos",
-      "Vestido cinza",
+      "Afro-house",
       "Escondidas"
     ]
   },
@@ -53,40 +53,40 @@
     "id": 6,
     "words": [
       "Colher",
-      "Seminário",
+      "Amapiano",
       "Inhaca",
-      "Copo amarelo",
+      "Fany Pfumo",
       "Cobué"
     ]
   },
   {
     "id": 7,
     "words": [
-      "Vidreiro",
+      "Dilon Djindji",
       "Jardim",
       "Gravata",
       "Flauta",
-      "Cominhos"
+      "Hernâni da Silva"
     ]
   },
   {
     "id": 8,
     "words": [
       "Pérola",
-      "Porta azul",
+      "Gabriela",
       "Triste",
       "Inglaterra",
-      "Macaquinho"
+      "Mingas"
     ]
   },
   {
     "id": 9,
     "words": [
-      "Happening",
+      "Moreira Chonguiça",
       "Animação",
-      "Protetor solar",
+      "Isabel Novella",
       "Graduação",
-      "Amplitude"
+      "Roberto Chitsondzo"
     ]
   },
   {
@@ -112,7 +112,7 @@
   {
     "id": 12,
     "words": [
-      "Calda de morango",
+      "Ghorwane",
       "França",
       "Lesma",
       "Impermeável",
@@ -124,9 +124,9 @@
     "words": [
       "Batedeira",
       "Centopeia",
-      "Peixe-espada branco",
+      "Banda Kakana",
       "Salmão",
-      "Carro roxo"
+      "Eyuphuro"
     ]
   },
   {
@@ -135,8 +135,8 @@
       "Varanda",
       "Pedreiro",
       "Botão",
-      "Copo vermelho",
-      "Camisa cinza"
+      "Mabulu",
+      "Orquestra Marrabenta Star"
     ]
   },
   {
@@ -156,7 +156,7 @@
       "Torradeira",
       "Rato",
       "Cantina",
-      "Caixote de lixo"
+      "Dj Ardiles"
     ]
   },
   {
@@ -166,13 +166,13 @@
       "Nyusi",
       "Pintor",
       "Pintainho",
-      "Janela branco"
+      "Mc Roger"
     ]
   },
   {
     "id": 18,
     "words": [
-      "África do Sul",
+      "Denny OG",
       "Surf",
       "Anoitecer",
       "Prima",
@@ -196,15 +196,15 @@
       "Fato",
       "Cérebro",
       "Dourado",
-      "Pastel de nata"
+      "Duas Caras"
     ]
   },
   {
     "id": 21,
     "words": [
       "Rua",
-      "Porta roxo",
-      "Pôr do sol",
+      "Iveth",
+      "Simba",
       "Mamba",
       "Mosca"
     ]
@@ -245,8 +245,8 @@
       "Anel",
       "Painel solar",
       "Segurança",
-      "Mala laranja",
-      "Prato laranja"
+      "Ellputo",
+      "Cr Boy"
     ]
   },
   {
@@ -272,7 +272,7 @@
   {
     "id": 28,
     "words": [
-      "Porta cinza",
+      "Liloca",
       "Esperto",
       "Geada",
       "Fotógrafo",
@@ -284,7 +284,7 @@
     "words": [
       "Alumínio",
       "Oferta",
-      "Escova de dentes",
+      "Julia Duarte",
       "Queixo",
       "Austrália"
     ]
@@ -312,7 +312,7 @@
   {
     "id": 32,
     "words": [
-      "Janela rosa",
+      "Marlene",
       "Teclado wireless",
       "Lentilhas",
       "Disco rígido",
@@ -333,7 +333,7 @@
     "id": 34,
     "words": [
       "Bolo",
-      "Mesa de centro",
+      "Tânia Tomé",
       "Pagar",
       "Morrumbala",
       "Yao"
@@ -365,7 +365,7 @@
       "Bifana",
       "Baleia",
       "Tete",
-      "Quadro roxo",
+      "Frango à Zambeziana",
       "Aikido"
     ]
   },
@@ -376,7 +376,7 @@
       "Xima",
       "Certificado",
       "Refila Boy",
-      "Cadeira coral"
+      "Tseu"
     ]
   },
   {
@@ -435,7 +435,7 @@
       "Dentista",
       "Satélite",
       "Nhau",
-      "Ilha de Moçambique",
+      "Nhangana",
       "Fogo"
     ]
   },
@@ -462,7 +462,7 @@
   {
     "id": 47,
     "words": [
-      "Toalha de rosto",
+      "Mboa",
       "Colômbia",
       "Igreja",
       "Massangena",
@@ -472,7 +472,7 @@
   {
     "id": 48,
     "words": [
-      "Vaso preto",
+      "Caril de caranguejo",
       "Brincos",
       "Chouriço",
       "Cometa",
@@ -502,7 +502,7 @@
   {
     "id": 51,
     "words": [
-      "Camisa verde",
+      "Camarão grelhado",
       "Quelimane",
       "Vitória",
       "Oásis",
@@ -513,7 +513,7 @@
     "id": 52,
     "words": [
       "Paxixa",
-      "Camisa coral",
+      "Peixe pedra",
       "Jeans",
       "Janeiro",
       "Rímel"
@@ -526,14 +526,14 @@
       "Nicoadala",
       "Lucro",
       "Sabão",
-      "Vestido vermelho"
+      "Magumba"
     ]
   },
   {
     "id": 54,
     "words": [
       "Advogado",
-      "Quadro coral",
+      "Chamussa",
       "Pescoço",
       "Economista",
       "Estante"
@@ -556,7 +556,7 @@
       "Estados Unidos",
       "Lioma",
       "Tamarindo",
-      "Prato dourado"
+      "Rissóis"
     ]
   },
   {
@@ -566,13 +566,13 @@
       "Cântaro",
       "Chorar",
       "Obstáculo",
-      "Linha de comboio"
+      "Pão com badjia"
     ]
   },
   {
     "id": 58,
     "words": [
-      "Carro branco",
+      "Pão com ovo",
       "Solha",
       "Rinoceronte",
       "Suave",
@@ -582,7 +582,7 @@
   {
     "id": 59,
     "words": [
-      "Toalha azul",
+      "Uputo",
       "Fita isoladora",
       "Madagáscar",
       "Búfalo",
@@ -605,18 +605,18 @@
       "Sapatos",
       "Gatinho",
       "Nível",
-      "Prato verde",
-      "Quadro branco"
+      "Nipa",
+      "Tontonto"
     ]
   },
   {
     "id": 62,
     "words": [
-      "Carro vermelho",
+      "Cabanga",
       "Canguru",
       "Forte",
       "Colega",
-      "Avião castanho"
+      "2M"
     ]
   },
   {
@@ -624,7 +624,7 @@
     "words": [
       "Maheu",
       "Torneira",
-      "Copo turquesa",
+      "Laurentina",
       "Tia",
       "Moldura"
     ]
@@ -632,7 +632,7 @@
   {
     "id": 64,
     "words": [
-      "Camisa roxo",
+      "Castle Lite",
       "Caderno prata",
       "Hematoma",
       "Ontem",
@@ -652,8 +652,8 @@
   {
     "id": 66,
     "words": [
-      "Toalha branco",
-      "Parafuso sextavado",
+      "Tipo Tinto",
+      "Castanha de caju",
       "Caneta",
       "Carriça",
       "Graviola"
@@ -663,7 +663,7 @@
     "id": 67,
     "words": [
       "Método",
-      "Vaso castanho",
+      "Leite de coco",
       "Wazimbo",
       "Honestidade",
       "Respiração"
@@ -682,8 +682,8 @@
   {
     "id": 69,
     "words": [
-      "Caderno laranja",
-      "Chapéu azul",
+      "Malambe",
+      "Maçanica",
       "Caderno lilás",
       "Picanço",
       "Scooter"
@@ -702,9 +702,9 @@
   {
     "id": 71,
     "words": [
-      "Sapato mostarda",
-      "Carro mostarda",
-      "Toalha dourado",
+      "Mafurra",
+      "Feijão nhemba",
+      "Feijão jugo",
       "Vilankulo",
       "Lasanha"
     ]
@@ -734,7 +734,7 @@
     "words": [
       "Andorinha",
       "Cambraia",
-      "Galeria de arte",
+      "Feijão manteiga",
       "Caramelo salgado",
       "Carbono"
     ]
@@ -754,7 +754,7 @@
     "words": [
       "Bolsa creme",
       "Submarino",
-      "Caneta cinza",
+      "Malagueta",
       "Golfe",
       "Paz"
     ]
@@ -776,7 +776,7 @@
       "Quadrado",
       "Toranja",
       "Rebite",
-      "Mesa vermelho"
+      "Chá de Gurué"
     ]
   },
   {
@@ -785,7 +785,7 @@
       "Cirurgião",
       "Testa",
       "Salsicha",
-      "Sapato rosa",
+      "Açúcar de Xinavane",
       "Dim sum"
     ]
   },
@@ -794,7 +794,7 @@
     "words": [
       "Gato",
       "Luanda",
-      "Bolsa coral",
+      "Gaza",
       "Quiabo",
       "Milho"
     ]
@@ -815,15 +815,15 @@
       "Pombo bravo",
       "Hidratação",
       "Camisa",
-      "Flauta de champanhe",
+      "Chibuto",
       "Evolução"
     ]
   },
   {
     "id": 83,
     "words": [
-      "Vaso mostarda",
-      "Toalha de banho",
+      "Maxixe",
+      "Zavala",
       "Videoarte",
       "Anilha",
       "Espelho"
@@ -843,9 +843,9 @@
     "id": 85,
     "words": [
       "Baía",
-      "Caderno roxo",
+      "Quissico",
       "Creche",
-      "Diamante de gould",
+      "Sofala",
       "Prumo"
     ]
   },
@@ -855,7 +855,7 @@
       "Tatu",
       "Ananás",
       "Tenaz",
-      "Bloco de cimento",
+      "Dondo",
       "Safari"
     ]
   },
@@ -873,16 +873,16 @@
     "id": 88,
     "words": [
       "Fany Mpfumo",
-      "Bolsa rosa",
+      "Marromeu",
       "Temporada",
-      "Bilhete de avião",
+      "Songo",
       "Falafel"
     ]
   },
   {
     "id": 89,
     "words": [
-      "Chapéu preto",
+      "Angónia",
       "Antílope",
       "Pintar",
       "Cordeiro",
@@ -915,7 +915,7 @@
       "Pangolim",
       "Lilongwe",
       "Comprimido",
-      "Bolsa castanho",
+      "Zambézia",
       "Carteira"
     ]
   },
@@ -936,14 +936,14 @@
       "Sistema",
       "Sussurrar",
       "Mavago",
-      "Bolsa bege"
+      "Alto Molócuè"
     ]
   },
   {
     "id": 95,
     "words": [
       "Xarope",
-      "Copo laranja",
+      "Cabo Delgado",
       "Mapiko",
       "Iaque",
       "Maio"
@@ -953,8 +953,8 @@
     "id": 96,
     "words": [
       "Combustível",
-      "Barco coral",
-      "Barco laranja",
+      "Mocímboa da Praia",
+      "Niassa",
       "Vazio",
       "Ano"
     ]
@@ -964,7 +964,7 @@
     "words": [
       "Braço",
       "Alta",
-      "Sapato roxo",
+      "Mandimba",
       "Gafanhoto",
       "Amaranto"
     ]
@@ -974,9 +974,9 @@
     "words": [
       "Saxofone",
       "Cais",
-      "Bolsa turquesa",
+      "Ponta Malongane",
       "Búzi",
-      "Camisa amarelo"
+      "Praia do Tofo"
     ]
   },
   {
@@ -992,10 +992,10 @@
   {
     "id": 100,
     "words": [
-      "Caneta azul",
+      "Praia da Barra",
       "Parapente",
       "Capoeira",
-      "Relógio de parede",
+      "Arquipélago de Bazaruto",
       "Foz"
     ]
   },
@@ -1005,7 +1005,7 @@
       "Jogar",
       "Botins",
       "Hoje",
-      "Copo rosa",
+      "Ilha de Benguerra",
       "Individual"
     ]
   },
@@ -1032,17 +1032,17 @@
   {
     "id": 104,
     "words": [
-      "Sumo de manga",
+      "Ilha de Magaruque",
       "Pesado",
       "Soma",
       "Jornalista",
-      "Caderno cinza"
+      "Ilha da Inhaca"
     ]
   },
   {
     "id": 105,
     "words": [
-      "Chá preto",
+      "Arquipélago das Quirimbas",
       "Bergamota",
       "Escrever",
       "Brigadeiro",
@@ -1052,10 +1052,10 @@
   {
     "id": 106,
     "words": [
-      "Mala azul",
+      "Ilha do Ibo",
       "Possibilidade",
       "Bode",
-      "Mesa mostarda",
+      "Parque Nacional da Gorongosa",
       "Acerola"
     ]
   },
@@ -1064,7 +1064,7 @@
     "words": [
       "Molécula",
       "Gavião",
-      "Chapéu turquesa",
+      "Reserva do Niassa",
       "Guitarrista",
       "Maestro"
     ]
@@ -1074,7 +1074,7 @@
     "words": [
       "Eclipse",
       "Skate",
-      "Vestido bege",
+      "Monte Namuli",
       "Brasil",
       "Lurdes Mutola"
     ]
@@ -1093,7 +1093,7 @@
     "id": 110,
     "words": [
       "Milange",
-      "Vaso laranja",
+      "Barragem de Cahora Bassa",
       "Laylizzy",
       "Girafa",
       "Farelo"
@@ -1102,7 +1102,7 @@
   {
     "id": 111,
     "words": [
-      "Barco azul",
+      "Ponte Maputo-Katembe",
       "Prejuízo",
       "Malangatana",
       "Elétrico",
@@ -1114,7 +1114,7 @@
     "words": [
       "Quarta-feira",
       "Cartaxo",
-      "Janela amarelo",
+      "Baía de Maputo",
       "Gerente",
       "Cetim"
     ]
@@ -1123,7 +1123,7 @@
     "id": 113,
     "words": [
       "Capão",
-      "Toalha bege",
+      "Canal de Moçambique",
       "Juiz",
       "Trinco",
       "Benfica"
@@ -1195,7 +1195,7 @@
       "Frasquinho",
       "Hidrogénio",
       "Sal",
-      "Aperto de mão",
+      "Oceano Índico",
       "Magoanine"
     ]
   },
@@ -1215,7 +1215,7 @@
       "Bochecha",
       "Copo lilás",
       "Motor",
-      "Copo verde",
+      "Joaquim Chissano",
       "Panfleto"
     ]
   },
@@ -1223,7 +1223,7 @@
     "id": 123,
     "words": [
       "Ventilador",
-      "Vaso vermelho",
+      "Armando Guebuza",
       "Carvão",
       "Pastor",
       "Entusiasmo"
@@ -1245,7 +1245,7 @@
       "Broinha",
       "Polo aquático",
       "Problema",
-      "Caderno turquesa",
+      "Filipe Nyusi",
       "Fumo"
     ]
   },
@@ -1263,10 +1263,10 @@
     "id": 127,
     "words": [
       "Gilé",
-      "Quadro laranja",
+      "Daniel Chapo",
       "Apresentação",
       "Bicicleta",
-      "Quadro azul"
+      "Marcelino dos Santos"
     ]
   },
   {
@@ -1276,13 +1276,13 @@
       "Correr",
       "Capim",
       "Jardim botânico",
-      "Janela roxo"
+      "Alberto Chipande"
     ]
   },
   {
     "id": 129,
     "words": [
-      "Porta dourado",
+      "Afonso Dhlakama",
       "Harpa",
       "Formal",
       "Mármore",
@@ -1294,8 +1294,8 @@
     "words": [
       "Panda",
       "Burro",
-      "Cadeira roxo",
-      "Luva de forno",
+      "Daviz Simango",
+      "Venâncio Mondlane",
       "Matemático"
     ]
   },
@@ -1303,10 +1303,10 @@
     "id": 131,
     "words": [
       "Esquadro",
-      "Tábua de passar",
+      "Ngungunhane",
       "Campismo",
       "Mês",
-      "Caderno azul"
+      "Maguiguana"
     ]
   },
   {
@@ -1322,10 +1322,10 @@
   {
     "id": 133,
     "words": [
-      "Janela coral",
+      "José Craveirinha",
       "Bolsinho",
       "Gérmen",
-      "Barco castanho",
+      "Noémia de Sousa",
       "Magro"
     ]
   },
@@ -1352,7 +1352,7 @@
   {
     "id": 136,
     "words": [
-      "Janela castanho",
+      "Rui de Noronha",
       "Sussundenga",
       "Valter Artístico",
       "Porta-moedas",
@@ -1362,7 +1362,7 @@
   {
     "id": 137,
     "words": [
-      "Safio do mar",
+      "Luís Bernardo Honwana",
       "Tricô",
       "Ouriço",
       "Pianista",
@@ -1373,7 +1373,7 @@
     "id": 138,
     "words": [
       "Música",
-      "Copo mostarda",
+      "Lília Momplé",
       "Marracuene",
       "Neve",
       "Tswa"
@@ -1396,7 +1396,7 @@
       "Craveirinha",
       "Nutricionista",
       "Gritar",
-      "Sapato vermelho"
+      "Suleiman Cassamo"
     ]
   },
   {
@@ -1425,8 +1425,8 @@
       "Caneta lilás",
       "Monte Binga",
       "Médico",
-      "Avião amarelo",
-      "Vaso verde"
+      "Nelson Saúte",
+      "Hirondina Joshua"
     ]
   },
   {
@@ -1436,7 +1436,7 @@
       "Feltro",
       "Amiga",
       "Humildade",
-      "Caneta castanho"
+      "Malangatana Ngwenya"
     ]
   },
   {
@@ -1474,8 +1474,8 @@
     "words": [
       "Chuabo",
       "Lisboa",
-      "Chaleirinha elétrica",
-      "Cadeira azul",
+      "Reinata Sadimba",
+      "Gonçalo Mabunda",
       "Cachorrinho"
     ]
   },
@@ -1483,7 +1483,7 @@
     "id": 149,
     "words": [
       "Diploma",
-      "Praia de Zalala",
+      "Reinildo Mandava",
       "Televisor",
       "Lavatório",
       "Teatro"
@@ -1496,24 +1496,24 @@
       "Margarina",
       "Liquidificador",
       "Entrar",
-      "Cadeira rosa"
+      "Zainadine Júnior"
     ]
   },
   {
     "id": 151,
     "words": [
-      "Bolsa vermelho",
+      "Clésio Baúque",
       "Galochas",
       "Relâmpago",
       "Escritório",
-      "Caneta roxo"
+      "Maria de Lurdes Mutola"
     ]
   },
   {
     "id": 152,
     "words": [
       "Sombrinha",
-      "Chapéu roxo",
+      "Clarisse Machanguana",
       "Barbeiro",
       "Azeitonas",
       "Enjoo"
@@ -1522,7 +1522,7 @@
   {
     "id": 153,
     "words": [
-      "Carne de vaca",
+      "Kurt Couto",
       "Pular",
       "Risoto",
       "Chopi",
@@ -1532,7 +1532,7 @@
   {
     "id": 154,
     "words": [
-      "Empregado de mesa",
+      "Mambas",
       "Mesa bordô",
       "Botswana",
       "Madumbe",
@@ -1543,7 +1543,7 @@
     "id": 155,
     "words": [
       "Zero",
-      "Vestido azul",
+      "Ferroviário de Maputo",
       "Gola",
       "Mar",
       "Guardanapo"
@@ -1556,7 +1556,7 @@
       "Marquise",
       "Andebol",
       "Semáforo",
-      "Forma de bolo"
+      "Desportivo de Maputo"
     ]
   },
   {
@@ -1565,8 +1565,8 @@
       "Fósforos",
       "Ar condicionado",
       "Floresta",
-      "Rolo de massa",
-      "Sapato coral"
+      "Liga Desportiva",
+      "Black Bulls"
     ]
   },
   {
@@ -1594,7 +1594,7 @@
     "words": [
       "China",
       "Cilindro",
-      "Vaso branco",
+      "Ferroviário da Beira",
       "Cameraman",
       "Venâncio"
     ]
@@ -1603,7 +1603,7 @@
     "id": 161,
     "words": [
       "Fomento",
-      "Barco cinza",
+      "Estádio do Zimpeto",
       "Trabalho",
       "Coluna",
       "Nyanja"
@@ -1612,7 +1612,7 @@
   {
     "id": 162,
     "words": [
-      "Camisa dourado",
+      "Estádio da Machava",
       "Mano",
       "Barreira",
       "Elefantinho",
@@ -1625,15 +1625,15 @@
       "Estrela-do-mar",
       "Pesca",
       "Pedra",
-      "Chá de camomila",
+      "Mussiro",
       "Criativo"
     ]
   },
   {
     "id": 164,
     "words": [
-      "Caderno coral",
-      "Porta coral",
+      "Xiguiane",
+      "Chinelo de dedo",
       "G2",
       "Cartola",
       "Projeto"
@@ -1672,7 +1672,7 @@
   {
     "id": 168,
     "words": [
-      "Colher de pedreiro",
+      "Macuti",
       "Raposa",
       "Fita-cola",
       "Laço",
@@ -1686,7 +1686,7 @@
       "Galo",
       "Gaita",
       "Corretor",
-      "Lenços de papel"
+      "Barraca"
     ]
   },
   {
@@ -1705,7 +1705,7 @@
       "Treliça",
       "Sumo",
       "Aprender",
-      "Cadeira mostarda",
+      "Mercado Central",
       "Diagnóstico"
     ]
   },
@@ -1724,9 +1724,9 @@
     "words": [
       "Carne moída",
       "Cerveja",
-      "Barco amarelo",
-      "Vestido coral",
-      "Prato branco"
+      "Mercado do Peixe",
+      "Mercado Xipamanine",
+      "Mercado Fajardo"
     ]
   },
   {
@@ -1746,17 +1746,17 @@
       "Atriz",
       "Angoche",
       "Físico",
-      "Mala mostarda"
+      "FEIMA"
     ]
   },
   {
     "id": 176,
     "words": [
-      "Mesa preto",
-      "Mesa turquesa",
+      "FACIM",
+      "Fortaleza de Maputo",
       "Cabelo",
       "Taxa",
-      "Sapato amarelo"
+      "Casa de Ferro"
     ]
   },
   {
@@ -1764,7 +1764,7 @@
     "words": [
       "Manica",
       "Pele",
-      "Mala turquesa",
+      "Estação do CFM",
       "Manhã",
       "Fervedor"
     ]
@@ -1784,7 +1784,7 @@
     "words": [
       "Cacana",
       "Pimenta",
-      "Caneta preto",
+      "Praça dos Heróis",
       "Limoeiro",
       "Resistência"
     ]
@@ -1795,7 +1795,7 @@
       "Pousada",
       "Bravo",
       "Brisa",
-      "Cadeira preto",
+      "Praça da Independência",
       "Cágado"
     ]
   },
@@ -1846,14 +1846,14 @@
       "Bombeiro",
       "Monte Namúli",
       "Fotomontagem",
-      "Caderno dourado"
+      "Avenida Julius Nyerere"
     ]
   },
   {
     "id": 186,
     "words": [
       "Estendal",
-      "Mala bege",
+      "Avenida 24 de Julho",
       "Baluarte",
       "Bónus",
       "Barracuda"
@@ -1873,7 +1873,7 @@
     "id": 188,
     "words": [
       "Travesseiro",
-      "Bolo de arroz",
+      "Avenida Marginal",
       "Comprar",
       "Mandioca",
       "Notícia"
@@ -1882,10 +1882,10 @@
   {
     "id": 189,
     "words": [
-      "Quadro cinza",
+      "EN1",
       "Assadeira",
       "Bucha",
-      "Mala cinza",
+      "Chapa 100",
       "Flamboyant"
     ]
   },
@@ -1905,7 +1905,7 @@
       "Arara",
       "Julho",
       "Bolsa lilás",
-      "Tartaranhão",
+      "My Love",
       "Copo bordô"
     ]
   },
@@ -1944,7 +1944,7 @@
     "words": [
       "Cola",
       "Amendoim",
-      "Quadro bege",
+      "Yango",
       "Trigo",
       "Lebre"
     ]
@@ -1956,13 +1956,13 @@
       "Lealdade",
       "Trovoada",
       "Jiu-jitsu",
-      "Porta bege"
+      "Bolt"
     ]
   },
   {
     "id": 197,
     "words": [
-      "Carro cinza",
+      "LAM",
       "Doninha",
       "Comer",
       "Caixa",
@@ -1975,7 +1975,7 @@
       "Carinho",
       "Terça-feira",
       "Chamuça",
-      "Carro dourado",
+      "Meticais",
       "Horta"
     ]
   },
@@ -1983,7 +1983,7 @@
     "id": 199,
     "words": [
       "Pantera",
-      "Ténis de mesa",
+      "Centavos",
       "Abre-latas",
       "Kibe",
       "Alto Molócue"
@@ -1992,7 +1992,7 @@
   {
     "id": 200,
     "words": [
-      "Escova de cabelo",
+      "M-Pesa",
       "Congro",
       "Mala prata",
       "Frango",
@@ -2013,7 +2013,7 @@
     "id": 202,
     "words": [
       "Calções",
-      "Camisa rosa",
+      "e-Mola",
       "Hummus",
       "Algodão doce",
       "Orçamento"
@@ -2022,17 +2022,17 @@
   {
     "id": 203,
     "words": [
-      "Vestido preto",
+      "mKesh",
       "Rádio",
       "Equidna",
       "Cal",
-      "Cadeira cinza"
+      "Ponto 24"
     ]
   },
   {
     "id": 204,
     "words": [
-      "Janela mostarda",
+      "Vodacom",
       "Rabanete",
       "Bombazina",
       "Manjericão",
@@ -2042,7 +2042,7 @@
   {
     "id": 205,
     "words": [
-      "Pistola de calafetagem",
+      "Movitel",
       "Cobrador",
       "Propaganda",
       "Terramoto",
@@ -2055,7 +2055,7 @@
       "Azoto",
       "Cápsula",
       "Serra circular",
-      "Prato mostarda",
+      "Tmcel",
       "Rola"
     ]
   },
@@ -2076,13 +2076,13 @@
       "Causa",
       "Coragem",
       "Seringa",
-      "Caixa de madeira"
+      "Recarga"
     ]
   },
   {
     "id": 209,
     "words": [
-      "Camisa bege",
+      "Mega",
       "Marfim",
       "Pergunta",
       "Conto",
@@ -2106,7 +2106,7 @@
       "Marcelino",
       "Restaurante",
       "Malhangalene",
-      "Carro bege"
+      "Txillar"
     ]
   },
   {
@@ -2132,7 +2132,7 @@
   {
     "id": 214,
     "words": [
-      "Sinal de trânsito",
+      "Maningue",
       "Dourada",
       "Toalha prata",
       "Shangana",
@@ -2156,7 +2156,7 @@
       "Casaco",
       "Polana",
       "Bacia",
-      "Chapéu dourado"
+      "Bué"
     ]
   },
   {
@@ -2175,8 +2175,8 @@
       "Canhoeiro",
       "Pequeno",
       "Cadeado",
-      "Bolsa dourado",
-      "Bolsa mostarda"
+      "Ntwana",
+      "Brada"
     ]
   },
   {
@@ -2196,13 +2196,13 @@
       "Cadeira bordô",
       "Roldana",
       "Porta lilás",
-      "Barco verde"
+      "Madala"
     ]
   },
   {
     "id": 221,
     "words": [
-      "Porta laranja",
+      "Cota",
       "Xicandzò",
       "Almofada",
       "Colina",
@@ -2212,10 +2212,10 @@
   {
     "id": 222,
     "words": [
-      "Copo coral",
+      "Putu",
       "Lápis",
       "Rim",
-      "Copo castanho",
+      "Mufana",
       "Leve"
     ]
   },
@@ -2235,14 +2235,14 @@
       "Esquadra",
       "Pemba",
       "Cotonetes",
-      "Scanner",
+      "Ntombi",
       "Panqueca"
     ]
   },
   {
     "id": 225,
     "words": [
-      "Mesa cinza",
+      "Khanimambo",
       "Ribeiro",
       "Biryani",
       "Feijão-verde",
@@ -2263,8 +2263,8 @@
     "id": 227,
     "words": [
       "Louro",
-      "Vestido laranja",
-      "Mala amarelo",
+      "Xikwembu",
+      "Marrabentar",
       "Queijo",
       "Router"
     ]
@@ -2272,8 +2272,8 @@
   {
     "id": 228,
     "words": [
-      "Máquina de café",
-      "Mala roxo",
+      "Banzar",
+      "Chunar",
       "Bongo",
       "Kamubukwana",
       "Ucanhe"
@@ -2285,7 +2285,7 @@
       "Robalo",
       "Performance",
       "Sorrir",
-      "Janela preto",
+      "Xibombar",
       "Lourena Nhate"
     ]
   },
@@ -2293,8 +2293,8 @@
     "id": 230,
     "words": [
       "Geladinho",
-      "Saco de lixo",
-      "Cadeira castanho",
+      "Cenas",
+      "Mambo",
       "Blazer",
       "Vaso prata"
     ]
@@ -2315,7 +2315,7 @@
       "Peixe-galo",
       "Alface",
       "Cruzeiro",
-      "Prato cinza",
+      "Boda",
       "GPS"
     ]
   },
@@ -2324,7 +2324,7 @@
     "words": [
       "Aço",
       "Negócio",
-      "Tartaranhãozinho",
+      "Esquema",
       "Ronga",
       "Reforma"
     ]
@@ -2333,9 +2333,9 @@
     "id": 234,
     "words": [
       "Pasteleiro",
-      "Cadeira verde",
+      "Chapa",
       "Basebol",
-      "Quadro turquesa",
+      "Terminal",
       "Mocuba"
     ]
   },
@@ -2353,7 +2353,7 @@
     "id": 236,
     "words": [
       "Velho",
-      "Bolsa laranja",
+      "Dumbanengue",
       "Nadador",
       "Escarlate",
       "Cansado"
@@ -2372,7 +2372,7 @@
   {
     "id": 238,
     "words": [
-      "Sapato bege",
+      "Mukhero",
       "Escavadora",
       "Chimpanzé",
       "Autoestrada",
@@ -2414,7 +2414,7 @@
     "words": [
       "Milénio",
       "Ator",
-      "Janela cinza",
+      "Mukherista",
       "Azul",
       "Gasolina"
     ]
@@ -2432,7 +2432,7 @@
   {
     "id": 244,
     "words": [
-      "Porta mostarda",
+      "Lobolo",
       "Letra",
       "Satay",
       "Romã",
@@ -2442,11 +2442,11 @@
   {
     "id": 245,
     "words": [
-      "Copo cinza",
+      "Mata-mata",
       "Beijo",
       "Cuamba",
       "Tratamento",
-      "Copo bege"
+      "Escondidinhas"
     ]
   },
   {
@@ -2493,17 +2493,17 @@
     "id": 250,
     "words": [
       "Salamandra",
-      "Dama do Bling",
+      "Terra Sonâmbula",
       "Babuíno",
       "Salto alto",
-      "Caixa de som"
+      "Niketche"
     ]
   },
   {
     "id": 251,
     "words": [
       "Barista",
-      "Scanner de código",
+      "Ualalapi",
       "Maçarico",
       "Cunhada",
       "Fotografia"
@@ -2522,7 +2522,7 @@
   {
     "id": 253,
     "words": [
-      "Mesa branco",
+      "Arte Makonde",
       "Portugal",
       "Mabermuda",
       "Ajudar",
@@ -2532,10 +2532,10 @@
   {
     "id": 254,
     "words": [
-      "Chapéu laranja",
+      "Pau-preto",
       "Crocodilo",
-      "Caderno preto",
-      "Toalha de mesa",
+      "Máscara",
+      "Cestaria",
       "Torrada"
     ]
   },
@@ -2546,7 +2546,7 @@
       "Choupa",
       "Meta",
       "Meias",
-      "Prato azul"
+      "Peneira"
     ]
   },
   {
@@ -2574,7 +2574,7 @@
     "words": [
       "Manteiga",
       "Churros",
-      "Mesa castanho",
+      "Panela de barro",
       "Barro",
       "Corretivo"
     ]
@@ -2596,7 +2596,7 @@
       "Fotão",
       "Puré",
       "Vénus",
-      "Quadro castanho"
+      "Fogareiro"
     ]
   },
   {
@@ -2645,16 +2645,16 @@
       "Esboço",
       "Pilates",
       "Tsunami",
-      "Copo branco",
+      "Lenha",
       "Templo"
     ]
   },
   {
     "id": 266,
     "words": [
-      "Camisa vermelho",
+      "Machamba",
       "Franga",
-      "Camisa branco",
+      "Enxada",
       "Perguntar",
       "Castor"
     ]
@@ -2664,7 +2664,7 @@
     "words": [
       "Aplicativo",
       "Peixe-palhaço",
-      "Ponta do Ouro",
+      "Catana",
       "Estádio",
       "Comboio"
     ]
@@ -2682,7 +2682,7 @@
   {
     "id": 269,
     "words": [
-      "Castanha portuguesa",
+      "Curral",
       "Morrumbene",
       "Historiador",
       "Camaleão",
@@ -2694,8 +2694,8 @@
     "words": [
       "Tosta mista",
       "Electricidade",
-      "Janela turquesa",
-      "Berbequim",
+      "Boi",
+      "Impála",
       "Viga"
     ]
   },
@@ -2716,7 +2716,7 @@
       "Quente",
       "Carneiro",
       "Vaso creme",
-      "Torta de limão"
+      "Tubarão-baleia"
     ]
   },
   {
@@ -2724,7 +2724,7 @@
     "words": [
       "Espaguete",
       "Polícia",
-      "Carro laranja",
+      "Tartaruga marinha",
       "Cadeira lilás",
       "Mero"
     ]
@@ -2736,7 +2736,7 @@
       "Bananeira",
       "Roteiro",
       "Palácio",
-      "Água com gás"
+      "Dugongo"
     ]
   },
   {
@@ -2754,7 +2754,7 @@
     "words": [
       "Preguiça",
       "Dedo",
-      "Copo azul",
+      "Embondeiro",
       "Rubi",
       "Músculo"
     ]
@@ -2762,11 +2762,11 @@
   {
     "id": 277,
     "words": [
-      "Toalha laranja",
+      "Umbila",
       "Perfume",
       "Píton",
       "Zimpeto",
-      "Avião turquesa"
+      "Coqueiro"
     ]
   },
   {
@@ -2783,8 +2783,8 @@
     "id": 279,
     "words": [
       "Trincha",
-      "Máquina de barbear",
-      "Sapato preto",
+      "25 de Junho",
+      "7 de Setembro",
       "Educador",
       "Telemóvel"
     ]
@@ -2793,7 +2793,7 @@
     "id": 280,
     "words": [
       "Rapaz",
-      "Bolsa branco",
+      "25 de Setembro",
       "Despertador",
       "Solda",
       "Lua nova"
@@ -2822,7 +2822,7 @@
   {
     "id": 283,
     "words": [
-      "Prato preto",
+      "1 de Maio",
       "Farinha",
       "Canja",
       "Colheita",
@@ -2843,7 +2843,7 @@
     "id": 285,
     "words": [
       "Televisão",
-      "Vestido dourado",
+      "4 de Outubro",
       "Borboleta",
       "Caldeirão",
       "Astrónomo"
@@ -2864,9 +2864,9 @@
     "words": [
       "Espeto",
       "Afeto",
-      "Sapato laranja",
+      "Acordo de Lusaka",
       "Molheira",
-      "Barco bege"
+      "FRELIMO"
     ]
   },
   {
@@ -2875,14 +2875,14 @@
       "Microondas",
       "Marinheiro",
       "Sapatilhas",
-      "Caderno castanho",
+      "RENAMO",
       "Vaso lilás"
     ]
   },
   {
     "id": 289,
     "words": [
-      "Caderno branco",
+      "MDM",
       "Hambúrguer",
       "Pilão",
       "Biscoitinho",
@@ -2893,17 +2893,17 @@
     "id": 290,
     "words": [
       "Ver",
-      "Salto em altura",
+      "PODEMOS",
       "Tiara",
-      "Mesa laranja",
-      "Jogo do galo"
+      "Bandeira Nacional",
+      "Baixa de Maputo"
     ]
   },
   {
     "id": 291,
     "words": [
       "Nyanga",
-      "Mesa azul",
+      "Titanic",
       "Abacate",
       "Polvo",
       "Athleisure"
@@ -2912,11 +2912,11 @@
   {
     "id": 292,
     "words": [
-      "Bolsa verde",
+      "Avatar",
       "Maxaquene",
-      "Berbequim de impacto",
-      "Mala branco",
-      "Avião mostarda"
+      "O Rei Leão",
+      "Vingadores",
+      "Homem-Aranha"
     ]
   },
   {
@@ -2936,7 +2936,7 @@
       "Aranha",
       "Flanela",
       "Arquiteto",
-      "Caderno amarelo"
+      "Batman"
     ]
   },
   {
@@ -2964,7 +2964,7 @@
     "words": [
       "Cascata",
       "Presilha",
-      "Taco de madeira",
+      "Super-Homem",
       "Marrupa",
       "Colete salva-vidas"
     ]
@@ -2972,19 +2972,19 @@
   {
     "id": 298,
     "words": [
-      "Porta rosa",
-      "Peixe-espada",
+      "Mulher-Maravilha",
+      "Joker",
       "Spray fixador",
-      "Porquinho-da-índia",
+      "Pantera Negra",
       "Refrigerante"
     ]
   },
   {
     "id": 299,
     "words": [
-      "Bomba de gasolina",
+      "Capitão América",
       "Orgulho",
-      "Banco de jardim",
+      "Homem de Ferro",
       "Juro",
       "Fosso"
     ]
@@ -2996,14 +2996,14 @@
       "Compasso",
       "Inhassunge",
       "Pequim",
-      "Caneta mostarda"
+      "Thor"
     ]
   },
   {
     "id": 301,
     "words": [
-      "Praia de Chongoene",
-      "Bolsa roxo",
+      "Hulk",
+      "Deadpool",
       "Passeio",
       "Ratinho",
       "Túnel"
@@ -3015,15 +3015,15 @@
       "Mana",
       "Caneca",
       "Cravo",
-      "Caneta bege",
-      "Cartão amarelo"
+      "Wolverine",
+      "Harry Potter"
     ]
   },
   {
     "id": 303,
     "words": [
       "Leão-marinho",
-      "Carro coral",
+      "O Senhor dos Anéis",
       "Vassoura",
       "Champô",
       "Acácia"
@@ -3033,9 +3033,9 @@
     "id": 304,
     "words": [
       "Musaranho",
-      "Toalha coral",
+      "Star Wars",
       "Garganta",
-      "Caril de amendoim",
+      "Darth Vader",
       "Luz"
     ]
   },
@@ -3054,7 +3054,7 @@
     "words": [
       "Vale",
       "Montanhismo",
-      "Porta vermelho",
+      "Yoda",
       "Natikiri",
       "Tapete"
     ]
@@ -3063,7 +3063,7 @@
     "id": 307,
     "words": [
       "Falar",
-      "Carro verde",
+      "Indiana Jones",
       "Protão",
       "Gengibre",
       "Tocar"
@@ -3112,9 +3112,9 @@
   {
     "id": 312,
     "words": [
-      "Mala rosa",
+      "Parque Jurássico",
       "Pátio",
-      "Caderno vermelho",
+      "Tubarão",
       "Aspirina",
       "Tamanduá"
     ]
@@ -3125,7 +3125,7 @@
       "Bolsa prata",
       "Rapariga",
       "Ndau",
-      "Mesa dourado",
+      "E.T. O Extraterrestre",
       "Amoras"
     ]
   },
@@ -3155,17 +3155,17 @@
       "Nota",
       "Destruir",
       "Canalizador",
-      "Cadeira laranja",
+      "Regresso ao Futuro",
       "Formiga"
     ]
   },
   {
     "id": 317,
     "words": [
-      "Prato rosa",
+      "Matrix",
       "Flamingo",
       "Pálpebra",
-      "Avião dourado",
+      "Exterminador Implacável",
       "Pudim"
     ]
   },
@@ -3214,7 +3214,7 @@
     "words": [
       "Margarida",
       "Lâmpada",
-      "Janela dourado",
+      "Alien",
       "Estilismo",
       "Cubata"
     ]
@@ -3232,11 +3232,11 @@
   {
     "id": 324,
     "words": [
-      "Vaso bege",
+      "Rocky",
       "Céu",
       "Kendo",
       "Vaca",
-      "Caneta branco"
+      "Rambo"
     ]
   },
   {
@@ -3256,14 +3256,14 @@
       "Vestido lilás",
       "Magenta",
       "Rissol",
-      "Prato amarelo"
+      "Velocidade Furiosa"
     ]
   },
   {
     "id": 327,
     "words": [
       "Taxista",
-      "Copo dourado",
+      "Missão Impossível",
       "Lenço",
       "Lagoa",
       "Publicidade"
@@ -3283,7 +3283,7 @@
     "id": 329,
     "words": [
       "Linho",
-      "Toalha mostarda",
+      "James Bond",
       "Marte",
       "Leque",
       "Quadro bordô"
@@ -3294,7 +3294,7 @@
     "words": [
       "Abajur",
       "Tímido",
-      "Lixa de unhas",
+      "John Wick",
       "Talharim",
       "Caldeirada"
     ]
@@ -3302,20 +3302,20 @@
   {
     "id": 331,
     "words": [
-      "Mesa rosa",
-      "Chapéu coral",
+      "Top Gun",
+      "Gladiador",
       "Nevoeiro",
-      "Máquina de lavar",
+      "Troia",
       "Escorpião"
     ]
   },
   {
     "id": 332,
     "words": [
-      "Sapato branco",
+      "300",
       "Papaieira",
       "Ouriço-do-mar",
-      "Nível a laser",
+      "Piratas das Caraíbas",
       "Costas"
     ]
   },
@@ -3363,10 +3363,10 @@
     "id": 337,
     "words": [
       "Vizinho",
-      "Avião azul",
-      "Mesa de cabeceira",
+      "Jack Sparrow",
+      "O Padrinho",
       "Língua",
-      "Prato vermelho"
+      "Scarface"
     ]
   },
   {
@@ -3374,9 +3374,9 @@
     "words": [
       "Calcinha",
       "Namarroi",
-      "Camisa mostarda",
+      "Pulp Fiction",
       "Caneco",
-      "Macaco hidráulico"
+      "Kill Bill"
     ]
   },
   {
@@ -3435,7 +3435,7 @@
       "Questão",
       "Responder",
       "Waffle",
-      "Porta amarelo",
+      "Django Libertado",
       "Chave"
     ]
   },
@@ -3482,7 +3482,7 @@
   {
     "id": 349,
     "words": [
-      "Leilão de arte",
+      "Clube de Combate",
       "Tolo",
       "Joystick",
       "Contorno",
@@ -3504,7 +3504,7 @@
     "words": [
       "Caderno bordô",
       "Acampamento",
-      "Camisa turquesa",
+      "Forrest Gump",
       "Coxa",
       "Fogão"
     ]
@@ -3526,7 +3526,7 @@
       "Tartaruga",
       "Natas",
       "Prato creme",
-      "Quadro mostarda"
+      "Interstellar"
     ]
   },
   {
@@ -3572,7 +3572,7 @@
   {
     "id": 358,
     "words": [
-      "Copo preto",
+      "A Origem",
       "Avô",
       "Kimchi",
       "Roti",
@@ -3593,10 +3593,10 @@
     "id": 360,
     "words": [
       "Rio Umbelúzi",
-      "Carro amarelo",
+      "Oppenheimer",
       "Modelar",
       "Xiguinha",
-      "Porta preto"
+      "Barbie"
     ]
   },
   {
@@ -3605,7 +3605,7 @@
       "Lilás",
       "Carro creme",
       "Windsurf",
-      "Carro turquesa",
+      "Mad Max",
       "Muffin"
     ]
   },
@@ -3623,7 +3623,7 @@
     "id": 363,
     "words": [
       "Genro",
-      "Caneta dourado",
+      "O Lobo de Wall Street",
       "Sisal",
       "Litografia",
       "Massinga"
@@ -3682,7 +3682,7 @@
   {
     "id": 369,
     "words": [
-      "Chapéu mostarda",
+      "O Exorcista",
       "Cravinho",
       "Perdiz",
       "Novembro",
@@ -3734,9 +3734,9 @@
     "words": [
       "Peneireiro",
       "Oftalmologista",
-      "Caneta rosa",
+      "It A Coisa",
       "Shawarma",
-      "Avião verde"
+      "Annabelle"
     ]
   },
   {
@@ -3745,7 +3745,7 @@
       "Cachecol",
       "Curioso",
       "Borda",
-      "Mesa amarelo",
+      "Jogos Mortais",
       "Gengiva"
     ]
   },
@@ -3766,7 +3766,7 @@
       "Papel",
       "Segundo",
       "Recepção",
-      "Mala verde"
+      "Pânico"
     ]
   },
   {
@@ -3774,7 +3774,7 @@
     "words": [
       "Ouvir",
       "Bisao",
-      "Prato coral",
+      "Um Lugar Silencioso",
       "Coala",
       "Frequência"
     ]
@@ -3786,7 +3786,7 @@
       "Leãozinho",
       "Baixo",
       "Lábio",
-      "Vaso amarelo"
+      "Parasitas"
     ]
   },
   {
@@ -3796,7 +3796,7 @@
       "Costela",
       "Morsa",
       "Luta livre",
-      "Toalha verde"
+      "Cidade de Deus"
     ]
   },
   {
@@ -3805,7 +3805,7 @@
       "Mopeia",
       "Roxo",
       "Prédio",
-      "Nascer do sol",
+      "Tropa de Elite",
       "Quinoa"
     ]
   },
@@ -3822,11 +3822,11 @@
   {
     "id": 383,
     "words": [
-      "Toalha cinza",
-      "Avião preto",
+      "Comboio de Sal e Açúcar",
+      "Frozen",
       "Croché",
       "Muro",
-      "Carro rosa"
+      "Elsa"
     ]
   },
   {
@@ -3893,10 +3893,10 @@
     "id": 390,
     "words": [
       "Beber",
-      "Caneta turquesa",
-      "Janela laranja",
+      "Toy Story",
+      "Woody",
       "Pastelaria",
-      "Toalha turquesa"
+      "Buzz Lightyear"
     ]
   },
   {
@@ -3905,7 +3905,7 @@
       "Dhlakama",
       "Marlim",
       "Website",
-      "Janela azul",
+      "À Procura de Nemo",
       "Pegador"
     ]
   },
@@ -3913,7 +3913,7 @@
     "id": 392,
     "words": [
       "Madrid",
-      "Chapéu rosa",
+      "Monstros e Companhia",
       "Vestido prata",
       "Bermudas",
       "Goiaba"
@@ -3934,7 +3934,7 @@
     "words": [
       "Vacina",
       "Navio",
-      "Bolsa preto",
+      "Os Incríveis",
       "Carro lilás",
       "Piranha"
     ]
@@ -3942,11 +3942,11 @@
   {
     "id": 395,
     "words": [
-      "Abutre preto",
+      "Divertida-Mente",
       "Paragem",
       "Talentoso",
-      "Mesa bege",
-      "Fone de ouvido"
+      "Ratatouille",
+      "Up Altamente"
     ]
   },
   {
@@ -3955,7 +3955,7 @@
       "Sombra",
       "Hospedeira",
       "Alegria",
-      "Avião rosa",
+      "Carros",
       "Caranguejo"
     ]
   },
@@ -3976,7 +3976,7 @@
       "Objetivo",
       "Escultor",
       "Engomar",
-      "Barco preto"
+      "Shrek"
     ]
   },
   {
@@ -3984,7 +3984,7 @@
     "words": [
       "Sobrinha",
       "Pega",
-      "Chapéu castanho",
+      "Kung Fu Panda",
       "Feio",
       "Caititu"
     ]
@@ -4006,13 +4006,13 @@
       "Pão",
       "Marrom",
       "Sentar",
-      "Óculos de sol"
+      "Minions"
     ]
   },
   {
     "id": 402,
     "words": [
-      "Mala castanho",
+      "A Idade do Gelo",
       "Vestido",
       "Grena",
       "Hotel",
@@ -4033,7 +4033,7 @@
     "id": 404,
     "words": [
       "Vespa",
-      "Mesa coral",
+      "Moana",
       "Atchara",
       "Calor",
       "Dominguez"
@@ -4046,15 +4046,15 @@
       "Cólica",
       "Nozes",
       "Holanda",
-      "Janela bege"
+      "Encanto"
     ]
   },
   {
     "id": 406,
     "words": [
-      "Vaso azul",
-      "Toalha castanho",
-      "Caderno bege",
+      "Aladino",
+      "A Bela e o Monstro",
+      "Cinderela",
       "Duro",
       "Exposição"
     ]
@@ -4064,15 +4064,15 @@
     "words": [
       "Injeção",
       "Camelo",
-      "Mesa verde",
-      "Tiro ao alvo",
+      "Branca de Neve",
+      "A Pequena Sereia",
       "Beterraba"
     ]
   },
   {
     "id": 408,
     "words": [
-      "Prego no pão",
+      "Super Mario Bros",
       "Descer",
       "Digestão",
       "Veleiro",
@@ -4114,8 +4114,8 @@
     "words": [
       "Dente",
       "Cisne",
-      "Quadro verde",
-      "Praia de Wimbe",
+      "Sonic",
+      "Pokémon",
       "Chanfuta"
     ]
   },
@@ -4123,8 +4123,8 @@
     "id": 413,
     "words": [
       "Mucuane",
-      "Mala de viagem",
-      "Porta branco",
+      "Crepúsculo",
+      "Os Jogos da Fome",
       "Batata-doce",
       "Chamada"
     ]
@@ -4142,7 +4142,7 @@
   {
     "id": 415,
     "words": [
-      "Barco dourado",
+      "O Diabo Veste Prada",
       "Partir",
       "Desafio",
       "Violoncelo",
@@ -4163,7 +4163,7 @@
     "id": 417,
     "words": [
       "Airbnb",
-      "Vaso roxo",
+      "La La Land",
       "Informal",
       "Trabalhar",
       "Solução"
@@ -4175,7 +4175,7 @@
       "Coral",
       "Tule",
       "Poluição",
-      "Vaso rosa",
+      "Bohemian Rhapsody",
       "Ulongué"
     ]
   },
@@ -4193,7 +4193,7 @@
     "id": 420,
     "words": [
       "Guincho",
-      "Caderno verde",
+      "Pretty Woman",
       "Pediatra",
       "Kitesurfe",
       "Canela"
@@ -4224,9 +4224,9 @@
     "words": [
       "Ilhéu",
       "Estação",
-      "Pano de prato",
+      "Sozinho em Casa",
       "Prateado",
-      "Quadro rosa"
+      "A Máscara"
     ]
   },
   {
@@ -4243,9 +4243,9 @@
     "id": 425,
     "words": [
       "Barril",
-      "Argamassa\", \"Reboco\", \"Estuque",
+      "Mr. Bean",
       "Afilhado",
-      "Carro azul",
+      "Chaplin",
       "Consulta"
     ]
   },
@@ -4253,7 +4253,7 @@
     "id": 426,
     "words": [
       "Gaio",
-      "Carro castanho",
+      "As Branquelas",
       "Currículo",
       "Arraia",
       "Grão-de-bico"
@@ -4263,10 +4263,10 @@
     "id": 427,
     "words": [
       "Brocado",
-      "Chapéu amarelo",
+      "Hora de Ponta",
       "Dormir",
       "Alce",
-      "Peixe-espada preto"
+      "Bad Boys"
     ]
   },
   {
@@ -4322,7 +4322,7 @@
   {
     "id": 433,
     "words": [
-      "Pasta de dentes",
+      "Homens de Negro",
       "Samosa",
       "Pé",
       "Orvalho",
@@ -4334,7 +4334,7 @@
     "words": [
       "Sino",
       "Mexerica",
-      "Relógio de pulso",
+      "Jumanji",
       "Baterista",
       "Enxaguante"
     ]
@@ -4353,10 +4353,10 @@
     "id": 436,
     "words": [
       "Voar",
-      "Toalha roxo",
+      "Karate Kid",
       "Ponte",
       "Timbila",
-      "Avião laranja"
+      "Invictus"
     ]
   },
   {
@@ -4372,7 +4372,7 @@
   {
     "id": 438,
     "words": [
-      "Papagaio de papel",
+      "Hotel Ruanda",
       "Tecido",
       "Correios",
       "Romance",
@@ -4402,7 +4402,7 @@
   {
     "id": 441,
     "words": [
-      "Vaso turquesa",
+      "Diamante de Sangue",
       "Broche",
       "Pico",
       "Moatize",
@@ -4412,7 +4412,7 @@
   {
     "id": 442,
     "words": [
-      "Sapato castanho",
+      "A Vida é Bela",
       "Mercado",
       "Coleção",
       "Fatura",
@@ -4425,7 +4425,7 @@
       "Espadarte",
       "Avião lilás",
       "Resultado",
-      "Mala preto",
+      "Intocáveis",
       "Lençol"
     ]
   },
@@ -4436,7 +4436,7 @@
       "Estrela",
       "Pilar",
       "Boliche",
-      "Caneta verde"
+      "Os Deuses Devem Estar Loucos"
     ]
   },
   {
@@ -4452,7 +4452,7 @@
   {
     "id": 446,
     "words": [
-      "Cartão vermelho",
+      "Leonardo DiCaprio",
       "Tanzânia",
       "Mesa prata",
       "Ornitorrinco",
@@ -4464,7 +4464,7 @@
     "words": [
       "Eusébio",
       "Feijoada",
-      "Bolsa azul",
+      "Brad Pitt",
       "Tonga",
       "Sommerschield"
     ]
@@ -4473,7 +4473,7 @@
     "id": 448,
     "words": [
       "Grua",
-      "Vestido turquesa",
+      "Tom Cruise",
       "Cartão",
       "Mesa lilás",
       "Plástico"
@@ -4492,18 +4492,18 @@
   {
     "id": 450,
     "words": [
-      "Avião vermelho",
+      "Will Smith",
       "Formão",
       "Bogue",
-      "Sapato dourado",
-      "Vaso coral"
+      "Denzel Washington",
+      "Morgan Freeman"
     ]
   },
   {
     "id": 451,
     "words": [
       "Porta prata",
-      "Vestido branco",
+      "Robert De Niro",
       "Videojogo",
       "Limpo",
       "Chigubo"
@@ -4512,11 +4512,11 @@
   {
     "id": 452,
     "words": [
-      "Quadro amarelo",
+      "Al Pacino",
       "Karaté",
-      "Vestido roxo",
-      "Avião branco",
-      "Porta turquesa"
+      "Tom Hanks",
+      "Johnny Depp",
+      "Keanu Reeves"
     ]
   },
   {
@@ -4524,7 +4524,7 @@
     "words": [
       "Banqueiro",
       "Padeiro",
-      "Barco mostarda",
+      "The Rock",
       "Mel",
       "Marceneiro"
     ]
@@ -4533,7 +4533,7 @@
     "id": 454,
     "words": [
       "Sanita",
-      "Creme de legumes",
+      "Vin Diesel",
       "Ferramenta",
       "Exemplo",
       "Reportagem"
@@ -4544,7 +4544,7 @@
     "words": [
       "Estacionamento",
       "Lula",
-      "Vestido verde",
+      "Arnold Schwarzenegger",
       "Circo",
       "Albacora"
     ]
@@ -4564,9 +4564,9 @@
     "words": [
       "Cortina",
       "Tempeh",
-      "Cadeira amarelo",
+      "Sylvester Stallone",
       "Avião creme",
-      "Vestido castanho"
+      "Jackie Chan"
     ]
   },
   {
@@ -4585,7 +4585,7 @@
       "Bacalhau",
       "Sofá",
       "Argila",
-      "Bolsa cinza",
+      "Bruce Lee",
       "Gordo"
     ]
   },
@@ -4595,7 +4595,7 @@
       "Noz-moscada",
       "Pregado",
       "Mueda",
-      "Caneta coral",
+      "Jim Carrey",
       "Peixe seco"
     ]
   },
@@ -4604,7 +4604,7 @@
     "words": [
       "Gargalhada",
       "Brownie",
-      "Mala vermelho",
+      "Eddie Murphy",
       "Talher",
       "Visão"
     ]
@@ -4622,9 +4622,9 @@
   {
     "id": 463,
     "words": [
-      "Cadeira vermelho",
+      "Adam Sandler",
       "Nadar",
-      "Costa do Sol",
+      "Scarlett Johansson",
       "Peru",
       "Sundae"
     ]
@@ -4632,8 +4632,8 @@
   {
     "id": 464,
     "words": [
-      "Barco branco",
-      "Janela verde",
+      "Angelina Jolie",
+      "Julia Roberts",
       "Porco",
       "Extinção",
       "Matapa"
@@ -4646,7 +4646,7 @@
       "Semana",
       "Camisa lilás",
       "Febre",
-      "Fio de nylon"
+      "Meryl Streep"
     ]
   },
   {
@@ -4665,7 +4665,7 @@
       "Barco lilás",
       "Tornado",
       "Portagem",
-      "Chapéu bege",
+      "Margot Robbie",
       "Cordilheira"
     ]
   },
@@ -4673,7 +4673,7 @@
     "id": 468,
     "words": [
       "Caril",
-      "Copo roxo",
+      "Zendaya",
       "Gás",
       "Serra",
       "Nthopi"
@@ -4684,7 +4684,7 @@
     "words": [
       "Chamanculo",
       "Riacho",
-      "Quadro preto",
+      "Viola Davis",
       "Chuva",
       "Washington"
     ]
@@ -4692,7 +4692,7 @@
   {
     "id": 470,
     "words": [
-      "Barco rosa",
+      "Lupita Nyong'o",
       "Galheteiro",
       "Anca",
       "Esponja",
@@ -4704,8 +4704,8 @@
     "words": [
       "Cubo",
       "Desemprego",
-      "Vestido mostarda",
-      "Toalha rosa",
+      "Marilyn Monroe",
+      "Steven Spielberg",
       "Viajar"
     ]
   },
@@ -4722,19 +4722,19 @@
   {
     "id": 473,
     "words": [
-      "Cadeira dourado",
+      "Christopher Nolan",
       "Hamster",
       "Adega",
       "Zoológico",
-      "Caneta amarelo"
+      "Quentin Tarantino"
     ]
   },
   {
     "id": 474,
     "words": [
-      "Vaso dourado",
+      "James Cameron",
       "Açorda",
-      "Toalha preto",
+      "Walt Disney",
       "Avental",
       "Receita"
     ]
@@ -4762,9 +4762,9 @@
   {
     "id": 477,
     "words": [
-      "Sapato azul",
+      "Stan Lee",
       "Lizha James",
-      "Cadeira turquesa",
+      "Óscar",
       "Edifício",
       "Cinzel"
     ]
@@ -4772,7 +4772,7 @@
   {
     "id": 478,
     "words": [
-      "Toalha vermelho",
+      "Tapete vermelho",
       "Sábado",
       "Mala lilás",
       "Harare",
@@ -4782,7 +4782,7 @@
   {
     "id": 479,
     "words": [
-      "Carro preto",
+      "Hollywood",
       "Rosa",
       "Xaile",
       "Serigrafia",
@@ -4793,7 +4793,7 @@
     "id": 480,
     "words": [
       "Trovão",
-      "Ferro de engomar",
+      "Bollywood",
       "Mário Coluna",
       "Garça",
       "Moçambique"
@@ -4804,7 +4804,7 @@
     "words": [
       "Ciclismo",
       "Península",
-      "Caderno mostarda",
+      "Nollywood",
       "Hora",
       "Escaravelho"
     ]
@@ -4826,14 +4826,14 @@
       "Ecossistema",
       "Pescador",
       "Camisa creme",
-      "Avião roxo"
+      "Banda sonora"
     ]
   },
   {
     "id": 484,
     "words": [
       "Primária",
-      "Cadeira bege",
+      "Legendas",
       "Pinhão",
       "Alho",
       "Miradouro"
@@ -4852,7 +4852,7 @@
   {
     "id": 486,
     "words": [
-      "Avião bege",
+      "Trailer",
       "Cavaquinho",
       "Setas",
       "Capivara",
@@ -4862,11 +4862,11 @@
   {
     "id": 487,
     "words": [
-      "Porta-guardanapos",
-      "Vaso cinza",
+      "Spoiler",
+      "Sequela",
       "Rotunda",
       "Tupia",
-      "Avião coral"
+      "Trilogia"
     ]
   },
   {
@@ -4894,8 +4894,8 @@
     "words": [
       "Maratona",
       "Croissant",
-      "Sumo de laranja",
-      "Porta verde",
+      "Pipocas",
+      "Sala de cinema",
       "Matrícula"
     ]
   },
@@ -4914,8 +4914,8 @@
     "words": [
       "Rodovalho",
       "Cartas",
-      "Camisa azul",
-      "Cabo de aço",
+      "Claquete",
+      "Netflix",
       "Curto"
     ]
   },
@@ -4923,7 +4923,7 @@
     "id": 493,
     "words": [
       "Eucalipto",
-      "Chapéu verde",
+      "Marvel",
       "Munhava",
       "Tentilhão",
       "Século"
@@ -4934,7 +4934,7 @@
     "words": [
       "Bife",
       "Tarefa",
-      "Prato turquesa",
+      "DC Comics",
       "Salsa",
       "Locutor"
     ]
@@ -4944,7 +4944,7 @@
     "words": [
       "Pulmão",
       "Bacon",
-      "Prato castanho",
+      "Pixar",
       "Muembe",
       "Carmim"
     ]
@@ -4953,7 +4953,7 @@
     "id": 496,
     "words": [
       "Check-in",
-      "Cadeira branco",
+      "Gandalf",
       "Preguiçoso",
       "Mole",
       "Frango assado"
@@ -4982,11 +4982,11 @@
   {
     "id": 499,
     "words": [
-      "Vestido amarelo",
+      "Gollum",
       "Reciclagem",
       "Torno",
       "Maré cheia",
-      "Prato roxo"
+      "Dumbledore"
     ]
   },
   {
@@ -5006,7 +5006,7 @@
       "Pântano",
       "Patarro",
       "Falcão",
-      "Caderno rosa"
+      "Voldemort"
     ]
   },
   {
@@ -5014,7 +5014,7 @@
     "words": [
       "Trabalhador",
       "Centeio",
-      "Prato bege",
+      "Thanos",
       "Pretória",
       "Senegal"
     ]
@@ -5053,7 +5053,7 @@
     "id": 506,
     "words": [
       "Respeito",
-      "Porta castanho",
+      "Godzilla",
       "Rio Búzi",
       "Lavar",
       "Catálogo"
@@ -5063,7 +5063,7 @@
     "id": 507,
     "words": [
       "Tiramisu",
-      "Caneta laranja",
+      "King Kong",
       "Pica-pau",
       "Trepatadeira",
       "Dygo Boy"
@@ -5072,9 +5072,9 @@
   {
     "id": 508,
     "words": [
-      "Camisa castanho",
+      "Drácula",
       "Pombo torcaz",
-      "Bolsa amarelo",
+      "Sherlock Holmes",
       "Saia",
       "Pulseira"
     ]
@@ -5126,17 +5126,17 @@
       "Espetada",
       "Trotinete",
       "Furão",
-      "Chapéu branco"
+      "Tarzan"
     ]
   },
   {
     "id": 514,
     "words": [
-      "Chá verde",
+      "Zorro",
       "Saca-rolhas",
       "Maquinista",
       "Sargento",
-      "Pão de milho"
+      "Willy Wonka"
     ]
   },
   {
@@ -5153,7 +5153,7 @@
     "id": 516,
     "words": [
       "Cabrito",
-      "Mala dourado",
+      "Família Addams",
       "Instalação",
       "Cheio",
       "Mafurreira"
@@ -5172,10 +5172,10 @@
   {
     "id": 518,
     "words": [
-      "Mesa roxo",
+      "La Casa de Papel",
       "Oceano",
-      "Barco roxo",
-      "Barco vermelho",
+      "Stranger Things",
+      "Round 6",
       "Periquito"
     ]
   },
@@ -5184,7 +5184,7 @@
     "words": [
       "Couve-flor",
       "Cebola",
-      "Fato de treino",
+      "Game of Thrones",
       "Soldador",
       "Chissano"
     ]
@@ -5234,7 +5234,7 @@
     "words": [
       "USTM",
       "Égua",
-      "Caneta vermelho",
+      "Breaking Bad",
       "Poderoso",
       "Tábua"
     ]
@@ -5252,7 +5252,7 @@
   {
     "id": 526,
     "words": [
-      "Chapéu vermelho",
+      "Peaky Blinders",
       "Resort",
       "Vela",
       "Púrpura",
@@ -5265,7 +5265,7 @@
       "Morcego",
       "Sol",
       "Imposto",
-      "Sapato verde",
+      "Vikings",
       "Revista"
     ]
   },
@@ -5302,11 +5302,11 @@
   {
     "id": 531,
     "words": [
-      "Pá de lixo",
+      "The Witcher",
       "Sopa",
       "Vestido creme",
-      "Chave de fendas",
-      "Mala coral"
+      "Wednesday",
+      "Bridgerton"
     ]
   },
   {
@@ -5343,7 +5343,7 @@
     "id": 535,
     "words": [
       "Banana",
-      "Sapato turquesa",
+      "The Crown",
       "Mecula",
       "Chuveiro",
       "Fiambre"
@@ -5403,7 +5403,7 @@
     "id": 541,
     "words": [
       "Pardal",
-      "Doce de leite",
+      "Black Mirror",
       "Noite",
       "Macramé",
       "Pote"
@@ -5412,11 +5412,11 @@
   {
     "id": 542,
     "words": [
-      "Sapato cinza",
+      "Dark",
       "Tarde",
       "Afilhada",
       "Pensão",
-      "Posto de vigia"
+      "Elite"
     ]
   },
   {
@@ -5453,7 +5453,7 @@
     "id": 546,
     "words": [
       "Bebé",
-      "Pão de água",
+      "Euphoria",
       "Courgette",
       "Serralheiro",
       "Bainha"
@@ -5475,7 +5475,7 @@
       "Cabeleireiro",
       "Pipoca doce",
       "Ralador",
-      "Vestido rosa",
+      "Sex Education",
       "Viola"
     ]
   },
@@ -5495,7 +5495,7 @@
       "Retângulo",
       "Junho",
       "Unha",
-      "Camisa laranja",
+      "Lupin",
       "Estratégia"
     ]
   },
@@ -5503,7 +5503,7 @@
     "id": 551,
     "words": [
       "Computador",
-      "Máquina de secar",
+      "Narcos",
       "Mucufi",
       "Rouxinol",
       "Tribunal"
@@ -5514,19 +5514,19 @@
     "words": [
       "Emprestar",
       "Moeda",
-      "Chapéu cinza",
+      "Pablo Escobar",
       "Paixão",
-      "Quadro dourado"
+      "Prison Break"
     ]
   },
   {
     "id": 553,
     "words": [
-      "Avião cinza",
+      "Michael Scofield",
       "Tangerina",
       "Podcast",
-      "Toalha amarelo",
-      "Espuma de barbear"
+      "Lost",
+      "The Walking Dead"
     ]
   },
   {
@@ -5544,7 +5544,7 @@
     "words": [
       "Asteroide",
       "Peixaria",
-      "Arroz de coco",
+      "Rick Grimes",
       "Quintal",
       "Topo"
     ]
@@ -5603,7 +5603,7 @@
     "id": 561,
     "words": [
       "Via láctea",
-      "Purificador de ar",
+      "The Last of Us",
       "Talho",
       "Troco",
       "Croquete"
@@ -5633,7 +5633,7 @@
     "id": 564,
     "words": [
       "Mexer",
-      "Camisa preto",
+      "The Boys",
       "Chuvisco",
       "Massagista",
       "Pepino"
@@ -5656,7 +5656,7 @@
       "Dançar",
       "Poltrona",
       "Tapir",
-      "Janela vermelho"
+      "The Mandalorian"
     ]
   },
   {
@@ -5674,7 +5674,7 @@
     "words": [
       "Enguia",
       "Mutuáli",
-      "Cesto de roupa",
+      "Baby Yoda",
       "Manicure",
       "Jiboia"
     ]
@@ -5692,7 +5692,7 @@
   {
     "id": 570,
     "words": [
-      "Quadro vermelho",
+      "Loki",
       "Porta-chaves",
       "Guia turístico",
       "Banheira",
