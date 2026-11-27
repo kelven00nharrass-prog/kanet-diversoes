@@ -1,4 +1,4 @@
-
+﻿
 function stopRoundEarly() {
   sounds.playClick();
   sounds.playBuzzer();
@@ -174,7 +174,7 @@ function getTeamIcon(team) {
 }
 
 /* ==========================================================================
-   KA'NET DIVERSÕES — ENGINE DO CLIENTE (JS)
+   KA-Net DIVERSÕES — ENGINE DO CLIENTE (JS)
    ========================================================================== */
 
 // 1. SISTEMA HÁPTICO / VIBRAÇÃO NATIVA ANDROID
@@ -745,7 +745,7 @@ function connectWebSocket(callback) {
   socket = new WebSocket(wsUrl);
 
   socket.onopen = () => {
-    console.log("Conectado ao servidor Ka'Net!");
+    console.log("Conectado ao servidor KA-Net!");
     if (heartbeatInterval) clearInterval(heartbeatInterval);
     // Iniciar batimento cardíaco para manter a conexão ativa
     heartbeatInterval = setInterval(() => {
