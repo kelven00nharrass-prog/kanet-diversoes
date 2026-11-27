@@ -10,11 +10,11 @@
   <meta name="format-detection" content="telephone=no">
   <meta name="color-scheme" content="dark">
   <title>Ka'Net diversões — O Jogo das Equipas</title>
-  <link rel="icon" type="image/png" href="favicon.png?v=21">
-  <link rel="shortcut icon" type="image/png" href="favicon.png?v=21">
-  <link rel="apple-touch-icon" href="favicon.png?v=21">
-  <link rel="manifest" href="manifest.json?v=21">
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="icon" type="image/png" href="favicon.png?v=22">
+  <link rel="shortcut icon" type="image/png" href="favicon.png?v=22">
+  <link rel="apple-touch-icon" href="favicon.png?v=22">
+  <link rel="manifest" href="manifest.json?v=22">
+  <link rel="stylesheet" href="style.css?v=22">
   <!-- Fonte Premium de Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -107,30 +107,30 @@
           </div>
 
           <!-- CONFIGURAÇÕES DO HOST (visíveis logo no topo no telemóvel) -->
-          <div class="host-only hidden settings-wrapper form-group">
+          <div class="host-only hidden settings-wrapper settings-wrapper-inline form-group">
             <label for="input-target-score">🏠 Pontos para ganhar:</label>
             <input type="number" id="input-target-score" value="30" min="10" max="50" class="input-field short-input">
           </div>
 
           <div class="host-only hidden settings-wrapper form-group">
-            <label style="margin-bottom: 10px; display: block;">🎲 Modo de Pontuação:</label>
+            <label>🎲 Modo de Pontuação:</label>
             <div class="dice-mode-toggle">
-              <button id="btn-mode-dado" class="btn btn-mode active" onclick="setDiceMode(true)">
+              <button type="button" id="btn-mode-dado" class="btn btn-mode active" onclick="setDiceMode(true)">
                 🎲 Com Dado<br><small>Acertos − Dado</small>
               </button>
-              <button id="btn-mode-semDado" class="btn btn-mode" onclick="setDiceMode(false)">
+              <button type="button" id="btn-mode-semDado" class="btn btn-mode" onclick="setDiceMode(false)">
                 ✅ Sem Dado<br><small>Só os Acertos</small>
               </button>
             </div>
           </div>
 
           <div class="host-only hidden settings-wrapper form-group">
-            <label style="margin-bottom: 10px; display: block;">🤖 Condução da Partida:</label>
+            <label>🤖 Condução da Partida:</label>
             <div class="dice-mode-toggle">
-              <button id="btn-mode-auto" class="btn btn-mode active" onclick="setAutoHostMode(true)">
+              <button type="button" id="btn-mode-auto" class="btn btn-mode active" onclick="setAutoHostMode(true)">
                 ⚡ Anfitrião Automático<br><small>Adversários validam / Auto-play</small>
               </button>
-              <button id="btn-mode-manual" class="btn btn-mode" onclick="setAutoHostMode(false)">
+              <button type="button" id="btn-mode-manual" class="btn btn-mode" onclick="setAutoHostMode(false)">
                 👑 Anfitrião Manual<br><small>Árbitro controla tudo</small>
               </button>
             </div>
@@ -138,13 +138,13 @@
 
           <!-- SELETOR DO MODO DE JOGO / BARALHO DE CARTAS -->
           <div class="host-only hidden settings-wrapper form-group">
-            <label style="margin-bottom: 10px; display: block; font-weight: 700;">📚 Baralho de Cartas / Modo de Jogo:</label>
+            <label>📚 Baralho de Cartas / Modo de Jogo:</label>
             <div class="dice-mode-toggle">
-              <button id="btn-mode-tj" class="btn btn-mode active" onclick="setGameDeckMode('tj')">
+              <button type="button" id="btn-mode-tj" class="btn btn-mode active" onclick="setGameDeckMode('tj')">
                 🕊️ Modo TJ<br><small>Testemunhas de Jeová</small>
               </button>
-              <button id="btn-mode-normal" class="btn btn-mode" onclick="setGameDeckMode('normal')">
-                🇲🇿 Modo Normal<br><small>Presidentes, Ministérios, Cores...</small>
+              <button type="button" id="btn-mode-normal" class="btn btn-mode" onclick="setGameDeckMode('normal')">
+                🇲🇿 Modo Normal<br><small>Moçambique, Cultura, Quotidiano...</small>
               </button>
             </div>
           </div>
@@ -600,6 +600,6 @@
 
   <!-- BIBLIOTECAS E SCRIPTS -->
   <script src="qrcode.min.js"></script>
-  <script src="app.js?v=21"></script>
+  <script src="app.js?v=22"></script>
 </body>
 </html>
