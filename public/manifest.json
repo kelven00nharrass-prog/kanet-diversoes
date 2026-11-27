@@ -1,8 +1,8 @@
 {
   "id": "com.kanet.diversoes",
-  "short_name": "Ka'Net",
-  "name": "Ka'Net diversões — O Jogo das Equipas",
-  "description": "O Jogo de Equipas 30 Segundos offline e online",
+  "short_name": "KA-Net",
+  "name": "KA-Net diversões — O Jogo das Equipas",
+  "description": "O Jogo de Equipas inspirado no 30 Segundos, feito em Moçambique",
   "icons": [
     {
       "src": "favicon.png?v=3",
@@ -19,8 +19,8 @@
   ],
   "start_url": "/?source=pwa",
   "scope": "/",
-  "background_color": "#07090e",
-  "theme_color": "#07090e",
+  "background_color": "#0a112d",
+  "theme_color": "#0a112d",
   "display": "standalone",
   "display_override": [
     "standalone",
