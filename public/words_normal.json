@@ -66,7 +66,7 @@
       "Jardim",
       "Gravata",
       "Flauta",
-      "Hernâni da Silva"
+      "Kuduro"
     ]
   },
   {
@@ -136,7 +136,7 @@
       "Pedreiro",
       "Botão",
       "Mabulu",
-      "Orquestra Marrabenta Star"
+      "Afrobeats"
     ]
   },
   {
@@ -313,7 +313,7 @@
     "id": 32,
     "words": [
       "Marlene",
-      "Teclado wireless",
+      "Rap",
       "Lentilhas",
       "Disco rígido",
       "Cotim"
@@ -365,7 +365,7 @@
       "Bifana",
       "Baleia",
       "Tete",
-      "Frango à Zambeziana",
+      "R&B",
       "Aikido"
     ]
   },
@@ -472,7 +472,7 @@
   {
     "id": 48,
     "words": [
-      "Caril de caranguejo",
+      "Pop",
       "Brincos",
       "Chouriço",
       "Cometa",
@@ -566,13 +566,13 @@
       "Cântaro",
       "Chorar",
       "Obstáculo",
-      "Pão com badjia"
+      "Rock"
     ]
   },
   {
     "id": 58,
     "words": [
-      "Pão com ovo",
+      "Reggae",
       "Solha",
       "Rinoceronte",
       "Suave",
@@ -653,7 +653,7 @@
     "id": 66,
     "words": [
       "Tipo Tinto",
-      "Castanha de caju",
+      "Jazz",
       "Caneta",
       "Carriça",
       "Graviola"
@@ -663,7 +663,7 @@
     "id": 67,
     "words": [
       "Método",
-      "Leite de coco",
+      "Gospel",
       "Wazimbo",
       "Honestidade",
       "Respiração"
@@ -735,7 +735,7 @@
       "Andorinha",
       "Cambraia",
       "Feijão manteiga",
-      "Caramelo salgado",
+      "Samba",
       "Carbono"
     ]
   },
@@ -776,7 +776,7 @@
       "Quadrado",
       "Toranja",
       "Rebite",
-      "Chá de Gurué"
+      "Funk"
     ]
   },
   {
@@ -785,7 +785,7 @@
       "Cirurgião",
       "Testa",
       "Salsicha",
-      "Açúcar de Xinavane",
+      "Sertanejo",
       "Dim sum"
     ]
   },
@@ -953,7 +953,7 @@
     "id": 96,
     "words": [
       "Combustível",
-      "Mocímboa da Praia",
+      "Dama do Bling",
       "Niassa",
       "Vazio",
       "Ano"
@@ -976,7 +976,7 @@
       "Cais",
       "Ponta Malongane",
       "Búzi",
-      "Praia do Tofo"
+      "Anselmo Ralph"
     ]
   },
   {
@@ -992,10 +992,10 @@
   {
     "id": 100,
     "words": [
-      "Praia da Barra",
+      "C4 Pedro",
       "Parapente",
       "Capoeira",
-      "Arquipélago de Bazaruto",
+      "Matias Damásio",
       "Foz"
     ]
   },
@@ -1005,7 +1005,7 @@
       "Jogar",
       "Botins",
       "Hoje",
-      "Ilha de Benguerra",
+      "Paulo Flores",
       "Individual"
     ]
   },
@@ -1032,17 +1032,17 @@
   {
     "id": 104,
     "words": [
-      "Ilha de Magaruque",
+      "Bonga",
       "Pesado",
       "Soma",
       "Jornalista",
-      "Ilha da Inhaca"
+      "Burna Boy"
     ]
   },
   {
     "id": 105,
     "words": [
-      "Arquipélago das Quirimbas",
+      "Wizkid",
       "Bergamota",
       "Escrever",
       "Brigadeiro",
@@ -1052,10 +1052,10 @@
   {
     "id": 106,
     "words": [
-      "Ilha do Ibo",
+      "Davido",
       "Possibilidade",
       "Bode",
-      "Parque Nacional da Gorongosa",
+      "Rema",
       "Acerola"
     ]
   },
@@ -1064,7 +1064,7 @@
     "words": [
       "Molécula",
       "Gavião",
-      "Reserva do Niassa",
+      "Tyla",
       "Guitarrista",
       "Maestro"
     ]
@@ -1093,7 +1093,7 @@
     "id": 110,
     "words": [
       "Milange",
-      "Barragem de Cahora Bassa",
+      "Master KG",
       "Laylizzy",
       "Girafa",
       "Farelo"
@@ -1102,7 +1102,7 @@
   {
     "id": 111,
     "words": [
-      "Ponte Maputo-Katembe",
+      "Jerusalema",
       "Prejuízo",
       "Malangatana",
       "Elétrico",
@@ -1114,7 +1114,7 @@
     "words": [
       "Quarta-feira",
       "Cartaxo",
-      "Baía de Maputo",
+      "Miriam Makeba",
       "Gerente",
       "Cetim"
     ]
@@ -1123,7 +1123,7 @@
     "id": 113,
     "words": [
       "Capão",
-      "Canal de Moçambique",
+      "Brenda Fassie",
       "Juiz",
       "Trinco",
       "Benfica"
@@ -1266,7 +1266,7 @@
       "Daniel Chapo",
       "Apresentação",
       "Bicicleta",
-      "Marcelino dos Santos"
+      "Hugh Masekela"
     ]
   },
   {
@@ -1325,7 +1325,7 @@
       "José Craveirinha",
       "Bolsinho",
       "Gérmen",
-      "Noémia de Sousa",
+      "Michael Jackson",
       "Magro"
     ]
   },
@@ -1352,7 +1352,7 @@
   {
     "id": 136,
     "words": [
-      "Rui de Noronha",
+      "Beyoncé",
       "Sussundenga",
       "Valter Artístico",
       "Porta-moedas",
@@ -1362,7 +1362,7 @@
   {
     "id": 137,
     "words": [
-      "Luís Bernardo Honwana",
+      "Rihanna",
       "Tricô",
       "Ouriço",
       "Pianista",
@@ -1436,7 +1436,7 @@
       "Feltro",
       "Amiga",
       "Humildade",
-      "Malangatana Ngwenya"
+      "Chris Brown"
     ]
   },
   {
@@ -1506,14 +1506,14 @@
       "Galochas",
       "Relâmpago",
       "Escritório",
-      "Maria de Lurdes Mutola"
+      "Drake"
     ]
   },
   {
     "id": 152,
     "words": [
       "Sombrinha",
-      "Clarisse Machanguana",
+      "Eminem",
       "Barbeiro",
       "Azeitonas",
       "Enjoo"
@@ -1543,7 +1543,7 @@
     "id": 155,
     "words": [
       "Zero",
-      "Ferroviário de Maputo",
+      "Tupac",
       "Gola",
       "Mar",
       "Guardanapo"
@@ -1556,7 +1556,7 @@
       "Marquise",
       "Andebol",
       "Semáforo",
-      "Desportivo de Maputo"
+      "Bob Marley"
     ]
   },
   {
@@ -1594,7 +1594,7 @@
     "words": [
       "China",
       "Cilindro",
-      "Ferroviário da Beira",
+      "Madonna",
       "Cameraman",
       "Venâncio"
     ]
@@ -1603,7 +1603,7 @@
     "id": 161,
     "words": [
       "Fomento",
-      "Estádio do Zimpeto",
+      "Shakira",
       "Trabalho",
       "Coluna",
       "Nyanja"
@@ -1612,7 +1612,7 @@
   {
     "id": 162,
     "words": [
-      "Estádio da Machava",
+      "Bruno Mars",
       "Mano",
       "Barreira",
       "Elefantinho",
@@ -1633,7 +1633,7 @@
     "id": 164,
     "words": [
       "Xiguiane",
-      "Chinelo de dedo",
+      "The Weeknd",
       "G2",
       "Cartola",
       "Projeto"
@@ -1664,7 +1664,7 @@
     "words": [
       "Orangotango",
       "Poema",
-      "Pipoca salgada",
+      "Taylor Swift",
       "Clips",
       "Fúcsia"
     ]
@@ -1724,7 +1724,7 @@
     "words": [
       "Carne moída",
       "Cerveja",
-      "Mercado do Peixe",
+      "Adele",
       "Mercado Xipamanine",
       "Mercado Fajardo"
     ]
@@ -1753,10 +1753,10 @@
     "id": 176,
     "words": [
       "FACIM",
-      "Fortaleza de Maputo",
+      "Ed Sheeran",
       "Cabelo",
       "Taxa",
-      "Casa de Ferro"
+      "Justin Bieber"
     ]
   },
   {
@@ -1764,7 +1764,7 @@
     "words": [
       "Manica",
       "Pele",
-      "Estação do CFM",
+      "Bad Bunny",
       "Manhã",
       "Fervedor"
     ]
@@ -1784,7 +1784,7 @@
     "words": [
       "Cacana",
       "Pimenta",
-      "Praça dos Heróis",
+      "Freddie Mercury",
       "Limoeiro",
       "Resistência"
     ]
@@ -1795,7 +1795,7 @@
       "Pousada",
       "Bravo",
       "Brisa",
-      "Praça da Independência",
+      "Queen",
       "Cágado"
     ]
   },
@@ -1846,14 +1846,14 @@
       "Bombeiro",
       "Monte Namúli",
       "Fotomontagem",
-      "Avenida Julius Nyerere"
+      "Beatles"
     ]
   },
   {
     "id": 186,
     "words": [
       "Estendal",
-      "Avenida 24 de Julho",
+      "Roberto Carlos",
       "Baluarte",
       "Bónus",
       "Barracuda"
@@ -2574,7 +2574,7 @@
     "words": [
       "Manteiga",
       "Churros",
-      "Panela de barro",
+      "Anitta",
       "Barro",
       "Corretivo"
     ]
@@ -2783,8 +2783,8 @@
     "id": 279,
     "words": [
       "Trincha",
-      "25 de Junho",
-      "7 de Setembro",
+      "Gusttavo Lima",
+      "Marília Mendonça",
       "Educador",
       "Telemóvel"
     ]
@@ -2793,7 +2793,7 @@
     "id": 280,
     "words": [
       "Rapaz",
-      "25 de Setembro",
+      "Auscultadores",
       "Despertador",
       "Solda",
       "Lua nova"
@@ -2822,7 +2822,7 @@
   {
     "id": 283,
     "words": [
-      "1 de Maio",
+      "DJ",
       "Farinha",
       "Canja",
       "Colheita",
@@ -2843,7 +2843,7 @@
     "id": 285,
     "words": [
       "Televisão",
-      "4 de Outubro",
+      "Concerto",
       "Borboleta",
       "Caldeirão",
       "Astrónomo"
@@ -2852,7 +2852,7 @@
   {
     "id": 286,
     "words": [
-      "Cadeia alimentar",
+      "Festival",
       "Fronteira",
       "Abrir",
       "Sarjeta",
@@ -2864,7 +2864,7 @@
     "words": [
       "Espeto",
       "Afeto",
-      "Acordo de Lusaka",
+      "Palco",
       "Molheira",
       "FRELIMO"
     ]
@@ -2896,7 +2896,7 @@
       "PODEMOS",
       "Tiara",
       "Bandeira Nacional",
-      "Baixa de Maputo"
+      "Refrão"
     ]
   },
   {
@@ -2914,7 +2914,7 @@
     "words": [
       "Avatar",
       "Maxaquene",
-      "O Rei Leão",
+      "Videoclipe",
       "Vingadores",
       "Homem-Aranha"
     ]
@@ -2923,7 +2923,7 @@
     "id": 293,
     "words": [
       "Brincar",
-      "Aquecimento global",
+      "Spotify",
       "Avó",
       "Ciclista",
       "Tornozelo"
@@ -2966,7 +2966,7 @@
       "Presilha",
       "Super-Homem",
       "Marrupa",
-      "Colete salva-vidas"
+      "Ilha de Moçambique"
     ]
   },
   {
@@ -2984,7 +2984,7 @@
     "words": [
       "Capitão América",
       "Orgulho",
-      "Homem de Ferro",
+      "Ponta do Ouro",
       "Juro",
       "Fosso"
     ]
@@ -3023,7 +3023,7 @@
     "id": 303,
     "words": [
       "Leão-marinho",
-      "O Senhor dos Anéis",
+      "África do Sul",
       "Vassoura",
       "Champô",
       "Acácia"
@@ -3125,7 +3125,7 @@
       "Bolsa prata",
       "Rapariga",
       "Ndau",
-      "E.T. O Extraterrestre",
+      "Cidade do Cabo",
       "Amoras"
     ]
   },
@@ -3155,7 +3155,7 @@
       "Nota",
       "Destruir",
       "Canalizador",
-      "Regresso ao Futuro",
+      "Nelspruit",
       "Formiga"
     ]
   },
@@ -3165,7 +3165,7 @@
       "Matrix",
       "Flamingo",
       "Pálpebra",
-      "Exterminador Implacável",
+      "Mbabane",
       "Pudim"
     ]
   },
@@ -3315,7 +3315,7 @@
       "300",
       "Papaieira",
       "Ouriço-do-mar",
-      "Piratas das Caraíbas",
+      "Lesoto",
       "Costas"
     ]
   },
@@ -3482,7 +3482,7 @@
   {
     "id": 349,
     "words": [
-      "Clube de Combate",
+      "Maseru",
       "Tolo",
       "Joystick",
       "Contorno",
@@ -3623,7 +3623,7 @@
     "id": 363,
     "words": [
       "Genro",
-      "O Lobo de Wall Street",
+      "Bulawayo",
       "Sisal",
       "Litografia",
       "Massinga"
@@ -3734,7 +3734,7 @@
     "words": [
       "Peneireiro",
       "Oftalmologista",
-      "It A Coisa",
+      "Maláui",
       "Shawarma",
       "Annabelle"
     ]
@@ -3774,7 +3774,7 @@
     "words": [
       "Ouvir",
       "Bisao",
-      "Um Lugar Silencioso",
+      "Blantyre",
       "Coala",
       "Frequência"
     ]
@@ -3796,7 +3796,7 @@
       "Costela",
       "Morsa",
       "Luta livre",
-      "Cidade de Deus"
+      "Dodoma"
     ]
   },
   {
@@ -3805,7 +3805,7 @@
       "Mopeia",
       "Roxo",
       "Prédio",
-      "Tropa de Elite",
+      "Dar es Salaam",
       "Quinoa"
     ]
   },
@@ -3822,7 +3822,7 @@
   {
     "id": 383,
     "words": [
-      "Comboio de Sal e Açúcar",
+      "Zanzibar",
       "Frozen",
       "Croché",
       "Muro",
@@ -3905,7 +3905,7 @@
       "Dhlakama",
       "Marlim",
       "Website",
-      "À Procura de Nemo",
+      "Botsuana",
       "Pegador"
     ]
   },
@@ -3913,7 +3913,7 @@
     "id": 392,
     "words": [
       "Madrid",
-      "Monstros e Companhia",
+      "Gaborone",
       "Vestido prata",
       "Bermudas",
       "Goiaba"
@@ -3984,7 +3984,7 @@
     "words": [
       "Sobrinha",
       "Pega",
-      "Kung Fu Panda",
+      "Windhoek",
       "Feio",
       "Caititu"
     ]
@@ -4012,7 +4012,7 @@
   {
     "id": 402,
     "words": [
-      "A Idade do Gelo",
+      "Benguela",
       "Vestido",
       "Grena",
       "Hotel",
@@ -4053,7 +4053,7 @@
     "id": 406,
     "words": [
       "Aladino",
-      "A Bela e o Monstro",
+      "Huambo",
       "Cinderela",
       "Duro",
       "Exposição"
@@ -4064,15 +4064,15 @@
     "words": [
       "Injeção",
       "Camelo",
-      "Branca de Neve",
-      "A Pequena Sereia",
+      "Cabo Verde",
+      "Guiné-Bissau",
       "Beterraba"
     ]
   },
   {
     "id": 408,
     "words": [
-      "Super Mario Bros",
+      "Bissau",
       "Descer",
       "Digestão",
       "Veleiro",
@@ -4124,7 +4124,7 @@
     "words": [
       "Mucuane",
       "Crepúsculo",
-      "Os Jogos da Fome",
+      "São Tomé e Príncipe",
       "Batata-doce",
       "Chamada"
     ]
@@ -4142,7 +4142,7 @@
   {
     "id": 415,
     "words": [
-      "O Diabo Veste Prada",
+      "São Tomé",
       "Partir",
       "Desafio",
       "Violoncelo",
@@ -4163,7 +4163,7 @@
     "id": 417,
     "words": [
       "Airbnb",
-      "La La Land",
+      "Antananarivo",
       "Informal",
       "Trabalhar",
       "Solução"
@@ -4224,7 +4224,7 @@
     "words": [
       "Ilhéu",
       "Estação",
-      "Sozinho em Casa",
+      "Maurícia",
       "Prateado",
       "A Máscara"
     ]
@@ -4263,7 +4263,7 @@
     "id": 427,
     "words": [
       "Brocado",
-      "Hora de Ponta",
+      "Seicheles",
       "Dormir",
       "Alce",
       "Bad Boys"
@@ -4322,7 +4322,7 @@
   {
     "id": 433,
     "words": [
-      "Homens de Negro",
+      "Nairobi",
       "Samosa",
       "Pé",
       "Orvalho",
@@ -4402,7 +4402,7 @@
   {
     "id": 441,
     "words": [
-      "Diamante de Sangue",
+      "Mombaça",
       "Broche",
       "Pico",
       "Moatize",
@@ -4412,7 +4412,7 @@
   {
     "id": 442,
     "words": [
-      "A Vida é Bela",
+      "Uganda",
       "Mercado",
       "Coleção",
       "Fatura",
@@ -4436,7 +4436,7 @@
       "Estrela",
       "Pilar",
       "Boliche",
-      "Os Deuses Devem Estar Loucos"
+      "Kampala"
     ]
   },
   {
@@ -4503,7 +4503,7 @@
     "id": 451,
     "words": [
       "Porta prata",
-      "Robert De Niro",
+      "Ruanda",
       "Videojogo",
       "Limpo",
       "Chigubo"
@@ -4544,7 +4544,7 @@
     "words": [
       "Estacionamento",
       "Lula",
-      "Arnold Schwarzenegger",
+      "Kigali",
       "Circo",
       "Albacora"
     ]
@@ -4772,7 +4772,7 @@
   {
     "id": 478,
     "words": [
-      "Tapete vermelho",
+      "Etiópia",
       "Sábado",
       "Mala lilás",
       "Harare",
@@ -4895,7 +4895,7 @@
       "Maratona",
       "Croissant",
       "Pipocas",
-      "Sala de cinema",
+      "Adis Abeba",
       "Matrícula"
     ]
   },
@@ -5172,7 +5172,7 @@
   {
     "id": 518,
     "words": [
-      "La Casa de Papel",
+      "Somália",
       "Oceano",
       "Stranger Things",
       "Round 6",
@@ -5184,7 +5184,7 @@
     "words": [
       "Couve-flor",
       "Cebola",
-      "Game of Thrones",
+      "Cairo",
       "Soldador",
       "Chissano"
     ]
@@ -5526,7 +5526,7 @@
       "Tangerina",
       "Podcast",
       "Lost",
-      "The Walking Dead"
+      "Alexandria"
     ]
   },
   {
@@ -5603,7 +5603,7 @@
     "id": 561,
     "words": [
       "Via láctea",
-      "The Last of Us",
+      "Gizé",
       "Talho",
       "Troco",
       "Croquete"
