@@ -932,7 +932,7 @@ function updateLobbyUI() {
   const displayEl = document.getElementById('display-game-mode');
   if (displayEl) {
     if (gameDeckMode === 'normal') {
-      displayEl.innerHTML = '🇲🇿 <strong>Modo Normal</strong> (Presidentes, Ministérios, Cores, Cultura)';
+      displayEl.innerHTML = '🇲🇿 <strong>Modo Normal</strong> (Moçambique, Cultura, Quotidiano)';
     } else {
       displayEl.innerHTML = '🕊️ <strong>Modo TJ</strong> (Testemunhas de Jeová)';
     }
@@ -1074,7 +1074,7 @@ function setGameDeckMode(mode) {
   const displayEl = document.getElementById('display-game-mode');
   if (displayEl) {
     if (gameDeckMode === 'normal') {
-      displayEl.innerHTML = '🇲🇿 <strong>Modo Normal</strong> (Presidentes, Ministérios, Cores, Cultura)';
+      displayEl.innerHTML = '🇲🇿 <strong>Modo Normal</strong> (Moçambique, Cultura, Quotidiano)';
     } else {
       displayEl.innerHTML = '🕊️ <strong>Modo TJ</strong> (Testemunhas de Jeová)';
     }
@@ -1386,12 +1386,17 @@ function renderHostControls() {
       li.innerHTML = `<span>${word}</span> <div class="check-pill"></div>`;
       
       li.addEventListener('click', () => {
+        const nextVal = !(gameState.activeRound.correctWords && gameState.activeRound.correctWords[index]);
+        if (gameState.activeRound.correctWords) {
+          gameState.activeRound.correctWords[index] = nextVal;
+        }
+        li.classList.toggle('checked', nextVal);
         sounds.playClick();
         socket.send(JSON.stringify({
           type: 'TOGGLE_WORD',
           payload: {
             wordIndex: index,
-            value: !isChecked
+            value: nextVal
           }
         }));
       });
@@ -1780,7 +1785,12 @@ function renderPlayerMode() {
             li.innerHTML = `<span><strong>${index + 1}.</strong> ${word}</span> <div class="check-pill"></div>`;
 
             li.addEventListener('click', () => {
-              if (!isChecked) {
+              const nextVal = !(gameState.activeRound.correctWords && gameState.activeRound.correctWords[index]);
+              if (gameState.activeRound.correctWords) {
+                gameState.activeRound.correctWords[index] = nextVal;
+              }
+              li.classList.toggle('checked', nextVal);
+              if (nextVal) {
                 Haptics.success();
               } else {
                 Haptics.tap();
@@ -1790,7 +1800,7 @@ function renderPlayerMode() {
                 type: 'TOGGLE_WORD',
                 payload: {
                   wordIndex: index,
-                  value: !isChecked
+                  value: nextVal
                 }
               }));
             });
