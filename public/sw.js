@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'kanet-cache-v25';
+﻿const CACHE_NAME = 'kanet-cache-v26';
 const ASSETS = [
   '/',
   '/index.html',
