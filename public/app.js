@@ -458,6 +458,8 @@ window.addEventListener('beforeinstallprompt', (e) => {
 window.addEventListener('DOMContentLoaded', () => {
   setupEventListeners();
   loadSavedSession();
+  // Pré-aquecer servidor e WebSocket para "Criar Sala" ser instantâneo
+  connectWebSocket();
   
   // Registar Service Worker para suporte PWA (Instalação e Offline)
   if ('serviceWorker' in navigator) {
@@ -710,9 +712,33 @@ function closeModal() {
 }
 
 // 4. ENVIO DE MENSAGENS E LIGAÇÃO AO BACKEND
+let pendingWsCallbacks = [];
+let heartbeatInterval = null;
+
+function resetEntryButtons() {
+  const btnCreate = document.getElementById('btn-create-room');
+  if (btnCreate) {
+    btnCreate.disabled = false;
+    btnCreate.innerText = 'Criar Sala';
+  }
+  const btnJoin = document.getElementById('btn-join-room');
+  if (btnJoin) {
+    btnJoin.disabled = false;
+    btnJoin.innerText = 'Entrar no Jogo';
+  }
+}
+
 function connectWebSocket(callback) {
   if (socket && socket.readyState === WebSocket.OPEN) {
     if (callback) callback();
+    return;
+  }
+
+  if (callback) {
+    pendingWsCallbacks.push(callback);
+  }
+
+  if (socket && socket.readyState === WebSocket.CONNECTING) {
     return;
   }
 
@@ -720,14 +746,16 @@ function connectWebSocket(callback) {
 
   socket.onopen = () => {
     console.log("Conectado ao servidor Ka'Net!");
+    if (heartbeatInterval) clearInterval(heartbeatInterval);
     // Iniciar batimento cardíaco para manter a conexão ativa
-    setInterval(() => {
-      if (socket.readyState === WebSocket.OPEN) {
+    heartbeatInterval = setInterval(() => {
+      if (socket && socket.readyState === WebSocket.OPEN) {
         socket.send(JSON.stringify({ type: 'HEARTBEAT' }));
       }
     }, 15000);
-    
-    if (callback) callback();
+
+    const callbacks = pendingWsCallbacks.splice(0);
+    callbacks.forEach(cb => cb());
   };
 
   socket.onmessage = (event) => {
@@ -737,24 +765,36 @@ function connectWebSocket(callback) {
 
   socket.onerror = (error) => {
     console.error("Erro na conexão:", error);
-    showToast("Falha na ligação ao servidor. Verifique o seu Wi-Fi.", "error");
+    pendingWsCallbacks = [];
+    resetEntryButtons();
+    if (roomId || document.getElementById('screen-lobby-join')?.classList.contains('active')) {
+      showToast("Falha na ligação ao servidor. Verifique o seu Wi-Fi.", "error");
+    }
   };
 
   socket.onclose = () => {
     console.log("Conexão fechada.");
-    showToast("Ligação perdida. Tentando reconectar...", "error");
-    // Auto-reconexão após 2 segundos
-    setTimeout(() => {
-      if (roomId) {
-        connectWebSocket(() => {
-          // Re-entrar na sala anterior
-          socket.send(JSON.stringify({
-            type: 'JOIN_ROOM',
-            payload: { roomId, playerName, role, team: playerTeam }
-          }));
-        });
-      }
-    }, 2000);
+    if (heartbeatInterval) {
+      clearInterval(heartbeatInterval);
+      heartbeatInterval = null;
+    }
+    if (roomId) {
+      showToast("Ligação perdida. Tentando reconectar...", "error");
+      // Auto-reconexão após 2 segundos
+      setTimeout(() => {
+        if (roomId) {
+          connectWebSocket(() => {
+            // Re-entrar na sala anterior
+            socket.send(JSON.stringify({
+              type: 'JOIN_ROOM',
+              payload: { roomId, playerName, role, team: playerTeam }
+            }));
+          });
+        }
+      }, 2000);
+    } else {
+      resetEntryButtons();
+    }
   };
 }
 
@@ -764,6 +804,7 @@ function handleServerMessage(message) {
 
   switch (type) {
     case 'ROOM_CREATED':
+      resetEntryButtons();
       roomId = payload.roomId;
       role = payload.role;
       isHost = true;
@@ -782,6 +823,7 @@ function handleServerMessage(message) {
       break;
 
     case 'JOINED_SUCCESS':
+      resetEntryButtons();
       roomId = payload.roomId;
       role = payload.role;
       playerName = payload.playerName;
@@ -831,6 +873,7 @@ function handleServerMessage(message) {
       break;
 
     case 'ERROR':
+      resetEntryButtons();
       showToast(payload, "error");
       break;
   }
@@ -854,6 +897,12 @@ function clearSession() {
 
 // 6. CONTROLADORES DOS FLUXOS DE ENTRADA/SAÍDA
 function createRoom() {
+  const btnCreate = document.getElementById('btn-create-room');
+  if (btnCreate && btnCreate.disabled) return;
+  if (btnCreate) {
+    btnCreate.disabled = true;
+    btnCreate.innerText = '⏳ A criar sala...';
+  }
   sounds.playClick();
   connectWebSocket(() => {
     socket.send(JSON.stringify({ type: 'CREATE_ROOM' }));
@@ -869,6 +918,13 @@ function joinRoom() {
   if (!code || code.length !== 5) {
     showToast("Por favor, introduza o código de 5 caracteres.", "error");
     return;
+  }
+
+  const btnJoin = document.getElementById('btn-join-room');
+  if (btnJoin && btnJoin.disabled) return;
+  if (btnJoin) {
+    btnJoin.disabled = true;
+    btnJoin.innerText = '⏳ A entrar...';
   }
 
   connectWebSocket(() => {
